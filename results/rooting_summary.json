@@ -1,0 +1,43 @@
+{
+ "n_exceptions": {
+  "2025.09.4": 0,
+  "2026.03.6": 0
+ },
+ "n_molecules_changed": {
+  "mhfp6_strings": 187,
+  "ring_strings": 1,
+  "rooted_radius_1": 0,
+  "rooted_radius_2": 187,
+  "rooted_radius_3": 187,
+  "unrooted_radius_1": 0,
+  "unrooted_radius_1_to_2": 34,
+  "unrooted_radius_1_to_3": 66,
+  "unrooted_radius_2": 34,
+  "unrooted_radius_3": 65
+ },
+ "n_molecules_changed_only_by_exchanged_marks": {
+  "mhfp6_strings": 112
+ },
+ "n_molecules_with_double_bond_stereo": 187,
+ "n_strings_changed": {
+  "mhfp6_strings": {
+   "all_marks_exchanged": 1009,
+   "differs_beyond_marks": 39,
+   "marks_differ": 158
+  },
+  "unrooted_radius_1_to_2": {
+   "all_marks_exchanged": 0,
+   "differs_beyond_marks": 13,
+   "marks_differ": 38
+  },
+  "unrooted_radius_1_to_3": {
+   "all_marks_exchanged": 0,
+   "differs_beyond_marks": 38,
+   "marks_differ": 164
+  }
+ },
+ "releases": [
+  "2025.09.4",
+  "2026.03.6"
+ ]
+}

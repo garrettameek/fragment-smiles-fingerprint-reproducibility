@@ -1,0 +1,5 @@
+key,n_molecules,old_unsupported,old_tagged,old_pct,new_unsupported,new_tagged,new_pct
+1,201,0,1694,0.0,2866,4560,62.9
+2 or 3,258,693,4638,14.9,7141,9391,76.0
+4 or more,433,6553,16234,40.4,28122,30268,92.9
+All,892,7246,22566,32.1,38129,44219,86.2

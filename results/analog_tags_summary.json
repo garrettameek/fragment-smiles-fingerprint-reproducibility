@@ -1,0 +1,297 @@
+{
+ "enantiomer": {
+  "(R)-amphetamine": {
+   "J_to_R_amphetamine": [
+    1.0,
+    1.0
+   ],
+   "J_to_dexamphetamine": [
+    0.5,
+    0.167
+   ],
+   "canonical_smiles": "C[C@@H](N)Cc1ccccc1",
+   "cip": [
+    "R"
+   ],
+   "methyl_feature": [
+    "CC",
+    "C[C@@H]"
+   ]
+  }
+ },
+ "new_release": "2025.09.4",
+ "old_release": "2025.09.3",
+ "pairs": {
+  "Cl_to_Br": {
+   "J_new_minus_old": {
+    "median": 0.004,
+    "n_equal": 16,
+    "n_higher": 50,
+    "n_lower": 1
+   },
+   "J_new_minus_old_where_inverted_tags": {
+    "median": null,
+    "n": 0,
+    "n_lower": 0
+   },
+   "n": 67,
+   "n_molecules": 67,
+   "new": {
+    "median_J": 0.726,
+    "n_with_inverted_tags": 0,
+    "pct_with_inverted_tags": 0.0
+   },
+   "old": {
+    "median_J": 0.711,
+    "n_with_inverted_tags": 0,
+    "pct_with_inverted_tags": 0.0
+   }
+  },
+  "F_to_Cl": {
+   "J_new_minus_old": {
+    "median": 0.005,
+    "n_equal": 21,
+    "n_higher": 63,
+    "n_lower": 0
+   },
+   "J_new_minus_old_where_inverted_tags": {
+    "median": null,
+    "n": 0,
+    "n_lower": 0
+   },
+   "n": 84,
+   "n_molecules": 84,
+   "new": {
+    "median_J": 0.732,
+    "n_with_inverted_tags": 0,
+    "pct_with_inverted_tags": 0.0
+   },
+   "old": {
+    "median_J": 0.727,
+    "n_with_inverted_tags": 0,
+    "pct_with_inverted_tags": 0.0
+   }
+  },
+  "NH2_to_NHMe": {
+   "J_new_minus_old": {
+    "median": 0.0,
+    "n_equal": 19,
+    "n_higher": 54,
+    "n_lower": 43
+   },
+   "J_new_minus_old_where_inverted_tags": {
+    "median": -0.165,
+    "n": 19,
+    "n_lower": 19
+   },
+   "n": 116,
+   "n_molecules": 116,
+   "new": {
+    "median_J": 0.748,
+    "n_with_inverted_tags": 19,
+    "pct_with_inverted_tags": 16.4
+   },
+   "old": {
+    "median_J": 0.77,
+    "n_with_inverted_tags": 3,
+    "pct_with_inverted_tags": 2.6
+   }
+  },
+  "OH_to_OMe": {
+   "J_new_minus_old": {
+    "median": -0.003,
+    "n_equal": 11,
+    "n_higher": 114,
+    "n_lower": 141
+   },
+   "J_new_minus_old_where_inverted_tags": {
+    "median": -0.267,
+    "n": 72,
+    "n_lower": 71
+   },
+   "n": 266,
+   "n_molecules": 266,
+   "new": {
+    "median_J": 0.661,
+    "n_with_inverted_tags": 72,
+    "pct_with_inverted_tags": 27.1
+   },
+   "old": {
+    "median_J": 0.693,
+    "n_with_inverted_tags": 27,
+    "pct_with_inverted_tags": 10.2
+   }
+  },
+  "all": {
+   "J_new_minus_old": {
+    "median": 0.002,
+    "n_equal": 67,
+    "n_higher": 281,
+    "n_lower": 185
+   },
+   "J_new_minus_old_where_inverted_tags": {
+    "median": -0.263,
+    "n": 91,
+    "n_lower": 90
+   },
+   "n": 533,
+   "n_molecules": 450,
+   "new": {
+    "median_J": 0.714,
+    "n_with_inverted_tags": 91,
+    "pct_with_inverted_tags": 17.1
+   },
+   "old": {
+    "median_J": 0.727,
+    "n_with_inverted_tags": 30,
+    "pct_with_inverted_tags": 5.6
+   }
+  }
+ },
+ "series": {
+  "2-fluoro": {
+   "J_to_R_amphetamine": [
+    0.308,
+    0.133
+   ],
+   "J_to_dexamphetamine": [
+    0.5,
+    0.5
+   ],
+   "canonical_smiles": "C[C@H](N)Cc1ccccc1F",
+   "cip": [
+    "S"
+   ],
+   "methyl_feature": [
+    "CC",
+    "C[C@H]"
+   ]
+  },
+  "3,4-methylenedioxy": {
+   "J_to_R_amphetamine": [
+    0.244,
+    0.078
+   ],
+   "J_to_dexamphetamine": [
+    0.436,
+    0.447
+   ],
+   "canonical_smiles": "C[C@H](N)Cc1ccc2c(c1)OCO2",
+   "cip": [
+    "S"
+   ],
+   "methyl_feature": [
+    "CC",
+    "C[C@H]"
+   ]
+  },
+  "4-chloro": {
+   "J_to_R_amphetamine": [
+    0.297,
+    0.091
+   ],
+   "J_to_dexamphetamine": [
+    0.6,
+    0.6
+   ],
+   "canonical_smiles": "C[C@H](N)Cc1ccc(Cl)cc1",
+   "cip": [
+    "S"
+   ],
+   "methyl_feature": [
+    "CC",
+    "C[C@H]"
+   ]
+  },
+  "4-fluoro": {
+   "J_to_R_amphetamine": [
+    0.297,
+    0.091
+   ],
+   "J_to_dexamphetamine": [
+    0.6,
+    0.6
+   ],
+   "canonical_smiles": "C[C@H](N)Cc1ccc(F)cc1",
+   "cip": [
+    "S"
+   ],
+   "methyl_feature": [
+    "CC",
+    "C[C@H]"
+   ]
+  },
+  "4-hydroxy": {
+   "J_to_R_amphetamine": [
+    0.297,
+    0.091
+   ],
+   "J_to_dexamphetamine": [
+    0.6,
+    0.6
+   ],
+   "canonical_smiles": "C[C@H](N)Cc1ccc(O)cc1",
+   "cip": [
+    "S"
+   ],
+   "methyl_feature": [
+    "CC",
+    "C[C@H]"
+   ]
+  },
+  "4-methoxy": {
+   "J_to_R_amphetamine": [
+    0.244,
+    0.133
+   ],
+   "J_to_dexamphetamine": [
+    0.5,
+    0.457
+   ],
+   "canonical_smiles": "COc1ccc(C[C@H](C)N)cc1",
+   "cip": [
+    "S"
+   ],
+   "methyl_feature": [
+    "CC",
+    "C[C@H]"
+   ]
+  },
+  "N-methyl": {
+   "J_to_R_amphetamine": [
+    0.364,
+    0.286
+   ],
+   "J_to_dexamphetamine": [
+    0.452,
+    0.286
+   ],
+   "canonical_smiles": "CN[C@@H](C)Cc1ccccc1",
+   "cip": [
+    "S"
+   ],
+   "methyl_feature": [
+    "CC",
+    "C[C@@H]"
+   ]
+  },
+  "dexamphetamine": {
+   "J_to_R_amphetamine": [
+    0.5,
+    0.167
+   ],
+   "J_to_dexamphetamine": [
+    1.0,
+    1.0
+   ],
+   "canonical_smiles": "C[C@H](N)Cc1ccccc1",
+   "cip": [
+    "S"
+   ],
+   "methyl_feature": [
+    "CC",
+    "C[C@H]"
+   ]
+  }
+ }
+}

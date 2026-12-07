@@ -1,0 +1,55 @@
+{
+ "mhfp_features": {
+  "1": {
+   "n_molecules": 201,
+   "n_molecules_with_unsupported_tag": 201,
+   "n_tagged_features": 4560,
+   "n_unparsed": 0,
+   "n_unsupported": 2866,
+   "pct_unsupported": 62.9
+  },
+  "2-3": {
+   "n_molecules": 258,
+   "n_molecules_with_unsupported_tag": 258,
+   "n_tagged_features": 9391,
+   "n_unparsed": 0,
+   "n_unsupported": 7141,
+   "pct_unsupported": 76.0
+  },
+  "4+": {
+   "n_molecules": 433,
+   "n_molecules_with_unsupported_tag": 433,
+   "n_tagged_features": 30269,
+   "n_unparsed": 0,
+   "n_unsupported": 28123,
+   "pct_unsupported": 92.9
+  },
+  "all": {
+   "n_molecules": 892,
+   "n_molecules_with_unsupported_tag": 892,
+   "n_tagged_features": 44220,
+   "n_unparsed": 0,
+   "n_unsupported": 38130,
+   "pct_unsupported": 86.2
+  }
+ },
+ "per_atom_fragments": {
+  "as_built": {
+   "n_molecules": 892,
+   "n_molecules_with_unsupported_tag": 892,
+   "n_tagged_features": 42447,
+   "n_unparsed": 0,
+   "n_unsupported": 36357,
+   "pct_unsupported": 85.7
+  },
+  "terminal_hydrogen_state_reset": {
+   "n_molecules": 892,
+   "n_molecules_with_unsupported_tag": 892,
+   "n_tagged_features": 41966,
+   "n_unparsed": 0,
+   "n_unsupported": 35849,
+   "pct_unsupported": 85.4
+  }
+ },
+ "rdkit": "2026.09.2"
+}

@@ -1,0 +1,6 @@
+key,n,pct,n_stereo_annotated,frac_stereo_annotated,n_other,frac_other
+MHFP6,1030,48.8,892,1.0,138,0.11330049261083744
+MAP4C,989,46.9,860,0.9641255605381166,129,0.10591133004926108
+MAP4,166,7.9,82,0.09192825112107623,84,0.06896551724137931
+"Morgan, radius 2",0,,0,,0,
+"Morgan, radius 2, chirality",0,,0,,0,

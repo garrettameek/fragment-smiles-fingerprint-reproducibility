@@ -1,0 +1,721 @@
+target,target_name,fingerprint,model,held_out_encoding,group,fold,auc
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,all,0,0.8908
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,all,1,0.916
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,all,2,0.8894
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,all,3,0.8733
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,all,4,0.8688
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,stereo_annotated,0,0.9491
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,stereo_annotated,1,0.9129
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,stereo_annotated,2,0.9263
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,stereo_annotated,3,0.9453
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,stereo_annotated,4,0.9268
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,other,0,0.8621
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,other,1,0.9123
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,other,2,0.876
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,other,3,0.8575
+CHEMBL203,EGFR,morgan_chiral,random_forest,same,other,4,0.848
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,all,0,0.8885
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,all,1,0.918
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,all,2,0.8883
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,all,3,0.871
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,all,4,0.868
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,stereo_annotated,0,0.9369
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,stereo_annotated,1,0.9223
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,stereo_annotated,2,0.9244
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,stereo_annotated,3,0.9411
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,stereo_annotated,4,0.9245
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,other,0,0.8621
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,other,1,0.9123
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,other,2,0.876
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,other,3,0.8575
+CHEMBL203,EGFR,morgan_chiral,random_forest,across,other,4,0.848
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,all,0,0.8953
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,all,1,0.9205
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,all,2,0.888
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,all,3,0.8766
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,all,4,0.8663
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,stereo_annotated,0,0.9559
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,stereo_annotated,1,0.9329
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,stereo_annotated,2,0.922
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,stereo_annotated,3,0.94
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,stereo_annotated,4,0.9336
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,other,0,0.8671
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,other,1,0.9132
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,other,2,0.8736
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,other,3,0.8629
+CHEMBL203,EGFR,morgan_chiral,random_forest,rebuilt,other,4,0.8442
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,all,0,0.8738
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,all,1,0.8826
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,all,2,0.8537
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,all,3,0.8385
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,all,4,0.8479
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,stereo_annotated,0,0.9106
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,stereo_annotated,1,0.876
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,stereo_annotated,2,0.8676
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,stereo_annotated,3,0.9374
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,stereo_annotated,4,0.8575
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,other,0,0.8555
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,other,1,0.8797
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,other,2,0.8424
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,other,3,0.818
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,same,other,4,0.8317
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,all,0,0.8748
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,all,1,0.8814
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,all,2,0.855
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,all,3,0.8375
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,all,4,0.8474
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,stereo_annotated,0,0.9112
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,stereo_annotated,1,0.8601
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,stereo_annotated,2,0.8794
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,stereo_annotated,3,0.9312
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,stereo_annotated,4,0.8518
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,other,0,0.8555
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,other,1,0.8797
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,other,2,0.8424
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,other,3,0.818
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,across,other,4,0.8317
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,all,0,0.8715
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,all,1,0.8815
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,all,2,0.8594
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,all,3,0.8336
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,all,4,0.8456
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,0,0.9205
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,1,0.8239
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,2,0.8919
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,3,0.8883
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,4,0.8789
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,other,0,0.8507
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,other,1,0.8869
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,other,2,0.8451
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,other,3,0.819
+CHEMBL203,EGFR,morgan_chiral,nearest_neighbors,rebuilt,other,4,0.8279
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,all,0,0.8678
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,all,1,0.9025
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,all,2,0.8837
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,all,3,0.8915
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,all,4,0.8796
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,stereo_annotated,0,0.8866
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,stereo_annotated,1,0.9168
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,stereo_annotated,2,0.8841
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,stereo_annotated,3,0.9183
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,stereo_annotated,4,0.9216
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,other,0,0.8698
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,other,1,0.8783
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,other,2,0.8816
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,other,3,0.8568
+CHEMBL204,Thrombin,morgan_chiral,random_forest,same,other,4,0.8169
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,all,0,0.8676
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,all,1,0.9001
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,all,2,0.8843
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,all,3,0.8891
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,all,4,0.8769
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,stereo_annotated,0,0.8861
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,stereo_annotated,1,0.9119
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,stereo_annotated,2,0.885
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,stereo_annotated,3,0.9161
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,stereo_annotated,4,0.9197
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,other,0,0.8698
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,other,1,0.8783
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,other,2,0.8816
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,other,3,0.8568
+CHEMBL204,Thrombin,morgan_chiral,random_forest,across,other,4,0.8169
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,all,0,0.8648
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,all,1,0.9024
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,all,2,0.8813
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,all,3,0.8888
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,all,4,0.8796
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,stereo_annotated,0,0.8849
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,stereo_annotated,1,0.9179
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,stereo_annotated,2,0.8858
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,stereo_annotated,3,0.9176
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,stereo_annotated,4,0.9226
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,other,0,0.8669
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,other,1,0.8746
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,other,2,0.8761
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,other,3,0.8507
+CHEMBL204,Thrombin,morgan_chiral,random_forest,rebuilt,other,4,0.8164
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,all,0,0.8786
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,all,1,0.8774
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,all,2,0.8552
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,all,3,0.8573
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,all,4,0.8453
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,stereo_annotated,0,0.8815
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,stereo_annotated,1,0.9019
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,stereo_annotated,2,0.8845
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,stereo_annotated,3,0.8866
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,stereo_annotated,4,0.8956
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,other,0,0.8807
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,other,1,0.8567
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,other,2,0.8299
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,other,3,0.8224
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,same,other,4,0.7835
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,all,0,0.8786
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,all,1,0.8778
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,all,2,0.8543
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,all,3,0.8606
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,all,4,0.8455
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,stereo_annotated,0,0.8819
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,stereo_annotated,1,0.9032
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,stereo_annotated,2,0.8833
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,stereo_annotated,3,0.8934
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,stereo_annotated,4,0.896
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,other,0,0.8807
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,other,1,0.8567
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,other,2,0.8299
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,other,3,0.8224
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,across,other,4,0.7835
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,all,0,0.8784
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,all,1,0.8774
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,all,2,0.8552
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,all,3,0.8613
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,all,4,0.8468
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,0,0.8793
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,1,0.9024
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,2,0.8838
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,3,0.8921
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,4,0.8937
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,other,0,0.882
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,other,1,0.8559
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,other,2,0.8308
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,other,3,0.8255
+CHEMBL204,Thrombin,morgan_chiral,nearest_neighbors,rebuilt,other,4,0.7876
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,all,0,0.9149
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,all,1,0.8945
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,all,2,0.9261
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,all,3,0.8861
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,all,4,0.8972
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,stereo_annotated,0,0.9396
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,stereo_annotated,1,0.883
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,stereo_annotated,2,0.9317
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,stereo_annotated,3,0.879
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,stereo_annotated,4,0.93
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,other,0,0.8338
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,other,1,0.9073
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,other,2,0.9057
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,other,3,0.905
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,same,other,4,0.8178
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,all,0,0.8972
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,all,1,0.8785
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,all,2,0.914
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,all,3,0.8703
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,all,4,0.8762
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,stereo_annotated,0,0.9206
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,stereo_annotated,1,0.8544
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,stereo_annotated,2,0.9165
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,stereo_annotated,3,0.8513
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,stereo_annotated,4,0.9093
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,other,0,0.8338
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,other,1,0.9073
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,other,2,0.9057
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,other,3,0.905
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,across,other,4,0.8178
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,all,0,0.9178
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,all,1,0.8985
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,all,2,0.9307
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,all,3,0.886
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,all,4,0.8969
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,stereo_annotated,0,0.9433
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,stereo_annotated,1,0.8898
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,stereo_annotated,2,0.9356
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,stereo_annotated,3,0.8794
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,stereo_annotated,4,0.9283
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,other,0,0.838
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,other,1,0.9062
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,other,2,0.9152
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,other,3,0.902
+CHEMBL233,μ-Opioid receptor,morgan_chiral,random_forest,rebuilt,other,4,0.8224
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,all,0,0.8631
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,all,1,0.848
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,all,2,0.8916
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,all,3,0.8108
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,all,4,0.879
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,stereo_annotated,0,0.895
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,stereo_annotated,1,0.8142
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,stereo_annotated,2,0.9029
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,stereo_annotated,3,0.7855
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,stereo_annotated,4,0.9123
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,other,0,0.7836
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,other,1,0.8733
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,other,2,0.863
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,other,3,0.8475
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,same,other,4,0.8175
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,all,0,0.8469
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,all,1,0.8376
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,all,2,0.8972
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,all,3,0.8066
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,all,4,0.8698
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,stereo_annotated,0,0.8717
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,stereo_annotated,1,0.8006
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,stereo_annotated,2,0.9145
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,stereo_annotated,3,0.7804
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,stereo_annotated,4,0.8973
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,other,0,0.7836
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,other,1,0.8733
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,other,2,0.863
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,other,3,0.8475
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,across,other,4,0.8175
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,all,0,0.8767
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,all,1,0.8407
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,all,2,0.902
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,all,3,0.8185
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,all,4,0.8692
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,0,0.9025
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,1,0.8094
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,2,0.9111
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,3,0.7893
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,4,0.8994
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,other,0,0.8086
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,other,1,0.8645
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,other,2,0.8765
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,other,3,0.8638
+CHEMBL233,μ-Opioid receptor,morgan_chiral,nearest_neighbors,rebuilt,other,4,0.8084
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,all,0,0.8701
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,all,1,0.8662
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,all,2,0.8673
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,all,3,0.8865
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,all,4,0.8663
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,stereo_annotated,0,0.8475
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,stereo_annotated,1,0.8468
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,stereo_annotated,2,0.8044
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,stereo_annotated,3,0.8695
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,stereo_annotated,4,0.8491
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,other,0,0.9384
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,other,1,0.9326
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,other,2,0.9075
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,other,3,0.938
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,same,other,4,0.8643
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,all,0,0.8369
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,all,1,0.8317
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,all,2,0.8439
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,all,3,0.8557
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,all,4,0.8331
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,stereo_annotated,0,0.7961
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,stereo_annotated,1,0.801
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,stereo_annotated,2,0.7718
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,stereo_annotated,3,0.8255
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,stereo_annotated,4,0.7983
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,other,0,0.9384
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,other,1,0.9326
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,other,2,0.9075
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,other,3,0.938
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,across,other,4,0.8643
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,all,0,0.8647
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,all,1,0.8673
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,all,2,0.8663
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,all,3,0.8905
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,all,4,0.8633
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,stereo_annotated,0,0.8408
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,stereo_annotated,1,0.8507
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,stereo_annotated,2,0.809
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,stereo_annotated,3,0.8727
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,stereo_annotated,4,0.8437
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,other,0,0.9356
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,other,1,0.9316
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,other,2,0.9083
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,other,3,0.946
+CHEMBL243,HIV-1 protease,morgan_chiral,random_forest,rebuilt,other,4,0.8686
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,all,0,0.8389
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,all,1,0.824
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,all,2,0.7758
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,all,3,0.7864
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,all,4,0.8318
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,stereo_annotated,0,0.8214
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,stereo_annotated,1,0.7907
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,stereo_annotated,2,0.7106
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,stereo_annotated,3,0.7465
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,stereo_annotated,4,0.8146
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,other,0,0.8801
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,other,1,0.9451
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,other,2,0.8469
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,other,3,0.9197
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,same,other,4,0.8481
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,all,0,0.8245
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,all,1,0.8304
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,all,2,0.7765
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,all,3,0.7756
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,all,4,0.8148
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,stereo_annotated,0,0.801
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,stereo_annotated,1,0.7986
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,stereo_annotated,2,0.7212
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,stereo_annotated,3,0.7326
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,stereo_annotated,4,0.7889
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,other,0,0.8801
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,other,1,0.9451
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,other,2,0.8469
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,other,3,0.9197
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,across,other,4,0.8481
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,all,0,0.8225
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,all,1,0.8443
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,all,2,0.778
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,all,3,0.8075
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,all,4,0.8274
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,0,0.8043
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,1,0.8173
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,2,0.7021
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,3,0.7801
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,4,0.8079
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,other,0,0.8701
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,other,1,0.9427
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,other,2,0.8708
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,other,3,0.8995
+CHEMBL243,HIV-1 protease,morgan_chiral,nearest_neighbors,rebuilt,other,4,0.8494
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,all,0,0.8139
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,all,1,0.8287
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,all,2,0.8436
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,all,3,0.7791
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,all,4,0.7815
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,stereo_annotated,0,0.7752
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,stereo_annotated,1,0.8037
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,stereo_annotated,2,0.846
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,stereo_annotated,3,0.6694
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,stereo_annotated,4,0.8155
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,other,0,0.8163
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,other,1,0.83
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,other,2,0.8433
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,other,3,0.7872
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,same,other,4,0.7834
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,all,0,0.8117
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,all,1,0.8279
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,all,2,0.8432
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,all,3,0.78
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,all,4,0.7807
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,stereo_annotated,0,0.7183
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,stereo_annotated,1,0.7742
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,stereo_annotated,2,0.8493
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,stereo_annotated,3,0.6912
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,stereo_annotated,4,0.7976
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,other,0,0.8163
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,other,1,0.83
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,other,2,0.8433
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,other,3,0.7872
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,across,other,4,0.7834
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,all,0,0.8134
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,all,1,0.8231
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,all,2,0.8445
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,all,3,0.7731
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,all,4,0.7905
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,stereo_annotated,0,0.7403
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,stereo_annotated,1,0.7907
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,stereo_annotated,2,0.8321
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,stereo_annotated,3,0.6845
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,stereo_annotated,4,0.8155
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,other,0,0.8173
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,other,1,0.8247
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,other,2,0.8447
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,other,3,0.7786
+CHEMBL279,VEGFR2,morgan_chiral,random_forest,rebuilt,other,4,0.7947
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,all,0,0.7754
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,all,1,0.773
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,all,2,0.7864
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,all,3,0.7683
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,all,4,0.756
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,stereo_annotated,0,0.7744
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,stereo_annotated,1,0.755
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,stereo_annotated,2,0.7161
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,stereo_annotated,3,0.6259
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,stereo_annotated,4,0.8405
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,other,0,0.7754
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,other,1,0.7738
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,other,2,0.7884
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,other,3,0.7775
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,same,other,4,0.7535
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,all,0,0.7748
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,all,1,0.7698
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,all,2,0.7867
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,all,3,0.766
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,all,4,0.7564
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,stereo_annotated,0,0.7557
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,stereo_annotated,1,0.7232
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,stereo_annotated,2,0.7291
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,stereo_annotated,3,0.6017
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,stereo_annotated,4,0.8452
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,other,0,0.7754
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,other,1,0.7738
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,other,2,0.7884
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,other,3,0.7775
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,across,other,4,0.7535
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,all,0,0.7788
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,all,1,0.7684
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,all,2,0.7911
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,all,3,0.768
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,all,4,0.7523
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,0,0.789
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,1,0.7164
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,2,0.7607
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,3,0.5781
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,4,0.819
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,other,0,0.7772
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,other,1,0.7743
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,other,2,0.7914
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,other,3,0.78
+CHEMBL279,VEGFR2,morgan_chiral,nearest_neighbors,rebuilt,other,4,0.7506
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,all,0,0.8879
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,all,1,0.8882
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,all,2,0.8631
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,all,3,0.9046
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,all,4,0.8588
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,stereo_annotated,0,0.9023
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,stereo_annotated,1,0.8726
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,stereo_annotated,2,0.8408
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,stereo_annotated,3,0.8823
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,stereo_annotated,4,0.8498
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,other,0,0.8429
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,other,1,0.8868
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,other,2,0.8832
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,other,3,0.9381
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,same,other,4,0.8528
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,all,0,0.8769
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,all,1,0.8646
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,all,2,0.8532
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,all,3,0.8898
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,all,4,0.8512
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,stereo_annotated,0,0.8898
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,stereo_annotated,1,0.836
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,stereo_annotated,2,0.8239
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,stereo_annotated,3,0.8602
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,stereo_annotated,4,0.8423
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,other,0,0.8429
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,other,1,0.8868
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,other,2,0.8832
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,other,3,0.9381
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,across,other,4,0.8528
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,all,0,0.887
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,all,1,0.8941
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,all,2,0.8677
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,all,3,0.8953
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,all,4,0.8592
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,stereo_annotated,0,0.9044
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,stereo_annotated,1,0.8798
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,stereo_annotated,2,0.8458
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,stereo_annotated,3,0.8717
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,stereo_annotated,4,0.8487
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,other,0,0.834
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,other,1,0.9046
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,other,2,0.8836
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,other,3,0.929
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,random_forest,rebuilt,other,4,0.8572
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,all,0,0.8405
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,all,1,0.8709
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,all,2,0.8564
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,all,3,0.8642
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,all,4,0.862
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,stereo_annotated,0,0.8607
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,stereo_annotated,1,0.852
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,stereo_annotated,2,0.8414
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,stereo_annotated,3,0.8289
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,stereo_annotated,4,0.8548
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,other,0,0.774
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,other,1,0.8786
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,other,2,0.8655
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,other,3,0.9169
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,same,other,4,0.8527
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,all,0,0.8421
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,all,1,0.8606
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,all,2,0.8575
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,all,3,0.8603
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,all,4,0.8471
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,stereo_annotated,0,0.8627
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,stereo_annotated,1,0.8361
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,stereo_annotated,2,0.8433
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,stereo_annotated,3,0.8245
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,stereo_annotated,4,0.8327
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,other,0,0.774
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,other,1,0.8786
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,other,2,0.8655
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,other,3,0.9169
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,across,other,4,0.8527
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,all,0,0.8277
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,all,1,0.86
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,all,2,0.8497
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,all,3,0.8575
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,all,4,0.842
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,0,0.84
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,1,0.8265
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,2,0.8344
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,3,0.808
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,4,0.8295
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,other,0,0.7795
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,other,1,0.8958
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,other,2,0.8604
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,other,3,0.9322
+CHEMBL284,Dipeptidyl peptidase 4,morgan_chiral,nearest_neighbors,rebuilt,other,4,0.8431
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,all,0,0.9335
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,all,1,0.9011
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,all,2,0.8969
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,all,3,0.8865
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,all,4,0.902
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,stereo_annotated,0,0.9705
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,stereo_annotated,1,0.9216
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,stereo_annotated,2,0.9543
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,stereo_annotated,3,0.9331
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,stereo_annotated,4,0.955
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,other,0,0.9002
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,other,1,0.8689
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,other,2,0.8361
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,other,3,0.8459
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,same,other,4,0.8615
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,all,0,0.9271
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,all,1,0.8882
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,all,2,0.8874
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,all,3,0.8686
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,all,4,0.8951
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,stereo_annotated,0,0.9622
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,stereo_annotated,1,0.9005
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,stereo_annotated,2,0.9495
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,stereo_annotated,3,0.8864
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,stereo_annotated,4,0.9472
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,other,0,0.9002
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,other,1,0.8689
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,other,2,0.8361
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,other,3,0.8459
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,across,other,4,0.8615
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,all,0,0.9339
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,all,1,0.8892
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,all,2,0.8978
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,all,3,0.8941
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,all,4,0.9033
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,stereo_annotated,0,0.9694
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,stereo_annotated,1,0.9284
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,stereo_annotated,2,0.9593
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,stereo_annotated,3,0.9461
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,stereo_annotated,4,0.9612
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,other,0,0.9032
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,other,1,0.8439
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,other,2,0.8335
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,other,3,0.848
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,random_forest,rebuilt,other,4,0.8575
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,all,0,0.912
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,all,1,0.8396
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,all,2,0.8668
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,all,3,0.8407
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,all,4,0.8924
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,stereo_annotated,0,0.9449
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,stereo_annotated,1,0.8656
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,stereo_annotated,2,0.9774
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,stereo_annotated,3,0.9425
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,stereo_annotated,4,0.9387
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,other,0,0.8864
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,other,1,0.8169
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,other,2,0.7832
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,other,3,0.7849
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,same,other,4,0.867
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,all,0,0.9152
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,all,1,0.8362
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,all,2,0.8674
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,all,3,0.8315
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,all,4,0.9045
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,stereo_annotated,0,0.9499
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,stereo_annotated,1,0.8513
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,stereo_annotated,2,0.9768
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,stereo_annotated,3,0.9129
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,stereo_annotated,4,0.9674
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,other,0,0.8864
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,other,1,0.8169
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,other,2,0.7832
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,other,3,0.7849
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,across,other,4,0.867
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,all,0,0.9193
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,all,1,0.8451
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,all,2,0.8751
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,all,3,0.8397
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,all,4,0.8977
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,0,0.9703
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,1,0.89
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,2,0.9771
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,3,0.9398
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,4,0.945
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,other,0,0.88
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,other,1,0.8181
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,other,2,0.7905
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,other,3,0.7875
+CHEMBL2034,Glucocorticoid receptor,morgan_chiral,nearest_neighbors,rebuilt,other,4,0.8736
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,all,0,0.8797
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,all,1,0.8477
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,all,2,0.8991
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,all,3,0.8799
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,all,4,0.8943
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,stereo_annotated,0,0.8395
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,stereo_annotated,1,0.8097
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,stereo_annotated,2,0.8943
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,stereo_annotated,3,0.8511
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,stereo_annotated,4,0.8624
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,other,0,0.864
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,other,1,0.876
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,other,2,0.8519
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,other,3,0.868
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,same,other,4,0.8981
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,all,0,0.8775
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,all,1,0.8458
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,all,2,0.8928
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,all,3,0.8733
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,all,4,0.8949
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,stereo_annotated,0,0.8374
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,stereo_annotated,1,0.8062
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,stereo_annotated,2,0.8827
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,stereo_annotated,3,0.8382
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,stereo_annotated,4,0.8641
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,other,0,0.864
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,other,1,0.876
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,other,2,0.8519
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,other,3,0.868
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,across,other,4,0.8981
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,all,0,0.8818
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,all,1,0.8508
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,all,2,0.891
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,all,3,0.8796
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,all,4,0.8965
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,stereo_annotated,0,0.8461
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,stereo_annotated,1,0.8101
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,stereo_annotated,2,0.8849
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,stereo_annotated,3,0.8509
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,stereo_annotated,4,0.8684
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,other,0,0.8596
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,other,1,0.887
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,other,2,0.8489
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,other,3,0.8695
+CHEMBL4822,β-Secretase 1,morgan_chiral,random_forest,rebuilt,other,4,0.8963
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,all,0,0.8439
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,all,1,0.8119
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,all,2,0.8598
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,all,3,0.8429
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,all,4,0.8489
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,stereo_annotated,0,0.8065
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,stereo_annotated,1,0.7687
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,stereo_annotated,2,0.8411
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,stereo_annotated,3,0.8045
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,stereo_annotated,4,0.8101
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,other,0,0.8216
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,other,1,0.8644
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,other,2,0.8432
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,other,3,0.8407
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,same,other,4,0.8524
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,all,0,0.8461
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,all,1,0.8167
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,all,2,0.8475
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,all,3,0.8406
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,all,4,0.8543
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,stereo_annotated,0,0.8143
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,stereo_annotated,1,0.7774
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,stereo_annotated,2,0.8163
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,stereo_annotated,3,0.801
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,stereo_annotated,4,0.8203
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,other,0,0.8216
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,other,1,0.8644
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,other,2,0.8432
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,other,3,0.8407
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,across,other,4,0.8524
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,all,0,0.8374
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,all,1,0.8132
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,all,2,0.8574
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,all,3,0.8399
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,all,4,0.8623
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,0,0.8006
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,1,0.7661
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,2,0.8392
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,3,0.7954
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,stereo_annotated,4,0.8338
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,other,0,0.8152
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,other,1,0.8719
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,other,2,0.8429
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,other,3,0.8445
+CHEMBL4822,β-Secretase 1,morgan_chiral,nearest_neighbors,rebuilt,other,4,0.8575

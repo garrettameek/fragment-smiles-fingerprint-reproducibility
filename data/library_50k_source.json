@@ -1,0 +1,27 @@
+{
+ "source": "chembl_37_chemreps.txt.gz",
+ "sha256": "ea6181ce8dc7af41974e35b92e1febb0c9dcbe2c62f7ccc4a5d983ac19f696e7",
+ "rdkit": "2025.09.3",
+ "seed": 20261120,
+ "n_records": 2897819,
+ "n_single_component": 2777094,
+ "n_single_component_max_length": {
+  "stereo_annotated": 792893,
+  "other": 1946296,
+  "all": 2739189
+ },
+ "n_eligible": {
+  "stereo_annotated": 792893,
+  "other": 1946243,
+  "all": 2739136
+ },
+ "n_drawn": {
+  "stereo_annotated": 25000,
+  "other": 25000
+ },
+ "n_queries": {
+  "stereo_annotated": 1000,
+  "other": 1000
+ },
+ "n_drawn_with_stereo_flag_equal_on_canonical_smiles": 50000
+}

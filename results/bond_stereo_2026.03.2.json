@@ -1,0 +1,16 @@
+{
+ "exception_messages": [
+  "bad bond stereo"
+ ],
+ "n_fragments": 17924,
+ "n_fragments_by_kind": {
+  "other_raised": 0,
+  "other_written": 15500,
+  "stereo_label_without_atoms_raised": 162,
+  "stereo_label_without_atoms_written": 2262
+ },
+ "n_molecules_raising": 33,
+ "n_molecules_with_double_bond_stereo": 187,
+ "n_molecules_with_stereo_label_without_atoms": 187,
+ "rdkit": "2026.03.2"
+}

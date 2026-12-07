@@ -1,0 +1,10 @@
+{
+ "n_molecules": 2110,
+ "n_order_dependent": {
+  "as_given": 391,
+  "canonical_input": 0
+ },
+ "n_rdkit_mhfp6_differs_from_mhfp": 0,
+ "n_reordered_molecules": 500,
+ "rdkit": "2025.09.4"
+}

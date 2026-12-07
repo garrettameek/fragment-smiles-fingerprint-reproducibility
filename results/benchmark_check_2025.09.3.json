@@ -1,0 +1,101 @@
+{
+ "rdkit": "2025.09.3",
+ "targets": {
+  "ChEMBL_10579": {
+   "mean_auc": 0.8775,
+   "mean_enrichment_factor_1pct": 62.54,
+   "n_actives": 100,
+   "n_decoys": 10000,
+   "n_stereo_annotated": 0,
+   "n_unparsed_dropped": 0
+  },
+  "ChEMBL_10752": {
+   "mean_auc": 0.7858,
+   "mean_enrichment_factor_1pct": 38.47,
+   "n_actives": 100,
+   "n_decoys": 10000,
+   "n_stereo_annotated": 0,
+   "n_unparsed_dropped": 0
+  },
+  "ChEMBL_11336": {
+   "mean_auc": 0.7463,
+   "mean_enrichment_factor_1pct": 35.12,
+   "n_actives": 100,
+   "n_decoys": 10000,
+   "n_stereo_annotated": 0,
+   "n_unparsed_dropped": 0
+  },
+  "ChEMBL_19905": {
+   "mean_auc": 0.7104,
+   "mean_enrichment_factor_1pct": 13.49,
+   "n_actives": 100,
+   "n_decoys": 10000,
+   "n_stereo_annotated": 0,
+   "n_unparsed_dropped": 0
+  },
+  "DUD_dhfr": {
+   "mean_auc": 0.9974,
+   "mean_enrichment_factor_1pct": 44.27,
+   "n_actives": 190,
+   "n_decoys": 8349,
+   "n_stereo_annotated": 0,
+   "n_unparsed_dropped": 1
+  },
+  "DUD_egfr": {
+   "mean_auc": 0.9205,
+   "mean_enrichment_factor_1pct": 43.69,
+   "n_actives": 365,
+   "n_decoys": 15560,
+   "n_stereo_annotated": 0,
+   "n_unparsed_dropped": 0
+  },
+  "DUD_gpb": {
+   "mean_auc": 0.9449,
+   "mean_enrichment_factor_1pct": 39.43,
+   "n_actives": 49,
+   "n_decoys": 2132,
+   "n_stereo_annotated": 0,
+   "n_unparsed_dropped": 0
+  },
+  "DUD_hivrt": {
+   "mean_auc": 0.6282,
+   "mean_enrichment_factor_1pct": 25.98,
+   "n_actives": 34,
+   "n_decoys": 1494,
+   "n_stereo_annotated": 0,
+   "n_unparsed_dropped": 0
+  },
+  "MUV_466": {
+   "mean_auc": 0.5243,
+   "mean_enrichment_factor_1pct": 9.38,
+   "n_actives": 30,
+   "n_decoys": 15000,
+   "n_stereo_annotated": 0,
+   "n_unparsed_dropped": 0
+  },
+  "MUV_689": {
+   "mean_auc": 0.5622,
+   "mean_enrichment_factor_1pct": 7.29,
+   "n_actives": 30,
+   "n_decoys": 15000,
+   "n_stereo_annotated": 0,
+   "n_unparsed_dropped": 0
+  },
+  "MUV_846": {
+   "mean_auc": 0.761,
+   "mean_enrichment_factor_1pct": 20.83,
+   "n_actives": 30,
+   "n_decoys": 15000,
+   "n_stereo_annotated": 0,
+   "n_unparsed_dropped": 0
+  },
+  "MUV_859": {
+   "mean_auc": 0.5749,
+   "mean_enrichment_factor_1pct": 1.04,
+   "n_actives": 30,
+   "n_decoys": 15000,
+   "n_stereo_annotated": 0,
+   "n_unparsed_dropped": 0
+  }
+ }
+}

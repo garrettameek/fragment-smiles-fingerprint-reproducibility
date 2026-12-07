@@ -1,0 +1,26 @@
+{
+ "baseline": "2025.09.3",
+ "mapc_fragment_strings": {
+  "n_identical_strings": 32,
+  "n_identical_strings_with_baseline_features": 32,
+  "n_reordered_only": 518,
+  "n_stereo_annotated": 892,
+  "n_tag_after_replacement": 342
+ },
+ "n_molecules": 2110,
+ "n_with_baseline_features": {
+  "as_released": {
+   "map4": 1944,
+   "mapc": 1121
+  },
+  "earlier_function_port": {
+   "map4": 2110,
+   "mapc": 2110
+  },
+  "stereochem_done_removed": {
+   "map4": 1944,
+   "mapc": 1788
+  }
+ },
+ "rdkit": "2025.09.4"
+}

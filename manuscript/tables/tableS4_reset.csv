@@ -1,0 +1,5 @@
+key,n_tagged,n_unsupported,pct
+"2025.09.3, as built",22566,7246,32.1
+"2025.09.3, after the reset",18379,51,0.3
+"2025.09.4, as built",42447,36357,85.7
+"2025.09.4, after the reset",41966,35849,85.4

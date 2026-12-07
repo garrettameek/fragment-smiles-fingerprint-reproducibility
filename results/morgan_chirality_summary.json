@@ -1,0 +1,62 @@
+{
+ "changed_from_previous": {
+  "2023.09.6 -> 2024.09.2": {
+   "morgan": {
+    "n_changed": 0,
+    "n_changed_stereo_annotated": 0,
+    "pct_changed": 0.0
+   },
+   "morgan_chiral": {
+    "n_changed": 0,
+    "n_changed_stereo_annotated": 0,
+    "pct_changed": 0.0
+   }
+  },
+  "2024.09.2 -> 2024.09.3": {
+   "morgan": {
+    "n_changed": 0,
+    "n_changed_stereo_annotated": 0,
+    "pct_changed": 0.0
+   },
+   "morgan_chiral": {
+    "J_with_own_bits_in_other_release": {
+     "changed": {
+      "median": 0.773,
+      "min": 0.375,
+      "n": 537,
+      "q10": 0.559
+     },
+     "stereo_annotated": {
+      "median": 0.849,
+      "min": 0.375,
+      "n": 892,
+      "q10": 0.625
+     }
+    },
+    "n_changed": 537,
+    "n_changed_stereo_annotated": 537,
+    "pct_changed": 25.5
+   }
+  },
+  "2024.09.3 -> 2024.09.6": {
+   "morgan": {
+    "n_changed": 0,
+    "n_changed_stereo_annotated": 0,
+    "pct_changed": 0.0
+   },
+   "morgan_chiral": {
+    "n_changed": 0,
+    "n_changed_stereo_annotated": 0,
+    "pct_changed": 0.0
+   }
+  }
+ },
+ "n_molecules": 2110,
+ "n_stereo_annotated": 892,
+ "releases": [
+  "2023.09.6",
+  "2024.09.2",
+  "2024.09.3",
+  "2024.09.6"
+ ]
+}

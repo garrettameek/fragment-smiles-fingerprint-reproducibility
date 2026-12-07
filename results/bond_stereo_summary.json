@@ -1,0 +1,144 @@
+{
+ "every_raising_fragment_has_stereo_label_without_atoms": true,
+ "n_fragments": 17924,
+ "n_molecules_with_double_bond_stereo": 187,
+ "per_release": {
+  "2025.09.3": {
+   "exception_messages": [],
+   "n_fragments_by_kind": {
+    "other_raised": 0,
+    "other_written": 17924,
+    "stereo_label_without_atoms_raised": 0,
+    "stereo_label_without_atoms_written": 0
+   },
+   "n_molecules_raising": 0,
+   "n_molecules_with_stereo_label_without_atoms": 0
+  },
+  "2025.09.4": {
+   "exception_messages": [],
+   "n_fragments_by_kind": {
+    "other_raised": 0,
+    "other_written": 15500,
+    "stereo_label_without_atoms_raised": 0,
+    "stereo_label_without_atoms_written": 2424
+   },
+   "n_molecules_raising": 0,
+   "n_molecules_with_stereo_label_without_atoms": 187
+  },
+  "2025.09.5": {
+   "exception_messages": [],
+   "n_fragments_by_kind": {
+    "other_raised": 0,
+    "other_written": 15500,
+    "stereo_label_without_atoms_raised": 0,
+    "stereo_label_without_atoms_written": 2424
+   },
+   "n_molecules_raising": 0,
+   "n_molecules_with_stereo_label_without_atoms": 187
+  },
+  "2025.09.6": {
+   "exception_messages": [],
+   "n_fragments_by_kind": {
+    "other_raised": 0,
+    "other_written": 15500,
+    "stereo_label_without_atoms_raised": 0,
+    "stereo_label_without_atoms_written": 2424
+   },
+   "n_molecules_raising": 0,
+   "n_molecules_with_stereo_label_without_atoms": 187
+  },
+  "2026.03.1": {
+   "exception_messages": [
+    "bad bond stereo"
+   ],
+   "n_fragments_by_kind": {
+    "other_raised": 0,
+    "other_written": 15500,
+    "stereo_label_without_atoms_raised": 162,
+    "stereo_label_without_atoms_written": 2262
+   },
+   "n_molecules_raising": 33,
+   "n_molecules_with_stereo_label_without_atoms": 187
+  },
+  "2026.03.2": {
+   "exception_messages": [
+    "bad bond stereo"
+   ],
+   "n_fragments_by_kind": {
+    "other_raised": 0,
+    "other_written": 15500,
+    "stereo_label_without_atoms_raised": 162,
+    "stereo_label_without_atoms_written": 2262
+   },
+   "n_molecules_raising": 33,
+   "n_molecules_with_stereo_label_without_atoms": 187
+  },
+  "2026.03.3": {
+   "exception_messages": [],
+   "n_fragments_by_kind": {
+    "other_raised": 0,
+    "other_written": 17924,
+    "stereo_label_without_atoms_raised": 0,
+    "stereo_label_without_atoms_written": 0
+   },
+   "n_molecules_raising": 0,
+   "n_molecules_with_stereo_label_without_atoms": 0
+  },
+  "2026.03.4": {
+   "exception_messages": [],
+   "n_fragments_by_kind": {
+    "other_raised": 0,
+    "other_written": 17924,
+    "stereo_label_without_atoms_raised": 0,
+    "stereo_label_without_atoms_written": 0
+   },
+   "n_molecules_raising": 0,
+   "n_molecules_with_stereo_label_without_atoms": 0
+  },
+  "2026.03.5": {
+   "exception_messages": [],
+   "n_fragments_by_kind": {
+    "other_raised": 0,
+    "other_written": 17924,
+    "stereo_label_without_atoms_raised": 0,
+    "stereo_label_without_atoms_written": 0
+   },
+   "n_molecules_raising": 0,
+   "n_molecules_with_stereo_label_without_atoms": 0
+  },
+  "2026.03.6": {
+   "exception_messages": [],
+   "n_fragments_by_kind": {
+    "other_raised": 0,
+    "other_written": 17924,
+    "stereo_label_without_atoms_raised": 0,
+    "stereo_label_without_atoms_written": 0
+   },
+   "n_molecules_raising": 0,
+   "n_molecules_with_stereo_label_without_atoms": 0
+  }
+ },
+ "releases": [
+  "2025.09.3",
+  "2025.09.4",
+  "2025.09.5",
+  "2025.09.6",
+  "2026.03.1",
+  "2026.03.2",
+  "2026.03.3",
+  "2026.03.4",
+  "2026.03.5",
+  "2026.03.6"
+ ],
+ "releases_raising": [
+  "2026.03.1",
+  "2026.03.2"
+ ],
+ "releases_with_stereo_label_without_atoms": [
+  "2025.09.4",
+  "2025.09.5",
+  "2025.09.6",
+  "2026.03.1",
+  "2026.03.2"
+ ]
+}

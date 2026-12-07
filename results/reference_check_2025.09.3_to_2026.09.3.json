@@ -1,0 +1,194 @@
+{
+ "errors_running": {},
+ "findings": [
+  "RDKit's canonical SMILES differs for 3 molecules. Their features were computed from different input strings.",
+  "MHFP6 features differ for 635 of 2110 molecules (458 stereo-annotated, 177 other).",
+  "  249 differ in chiral tags only.",
+  "  217 differ in the order in which the atoms of a fragment are written, with or without tags.",
+  "  168 differ in double-bond marks, with or without chiral tags.",
+  "  1 differs in other ways (the fragments differ).",
+  "Cause: 454 of 635 are restored when each fragment is built by a port of pathToSubmol as it was before RDKit 2025.09.4 (pull request 8811), 0 of them by removing the _StereochemDone property from each fragment alone. These differences come from the reimplementation of pathToSubmol in RDKit 2025.09.4.",
+  "181 of 635 are not restored by either variant; 181 of them carry a double-bond stereo mark. The RDKit 2026.03.1 release notes announce a new algorithm for canonicalizing double bonds in SMILES output, which was not tested here.",
+  "MAP4C features differ for 323 molecules (238 stereo-annotated, 85 other). Their cause was not tested.",
+  "3 SMILES of the input file are not RDKit's canonical SMILES. The features here were computed from canonical input.",
+  "Fingerprints, indexes and models stored under the reference environment should be recomputed before they are used with this one."
+ ],
+ "identical": false,
+ "mapc": {
+  "n_differ": 323,
+  "n_differ_other": 85,
+  "n_differ_stereo_annotated": 238,
+  "n_not_encoded": 0
+ },
+ "mhfp6": {
+  "cause": {
+   "n_not_restored": 181,
+   "n_not_restored_with_double_bond_mark": 181,
+   "n_restored_by_port_of_earlier_pathToSubmol": 454,
+   "n_restored_by_removing_StereochemDone": 0,
+   "n_tested": 635,
+   "not_restored_ids": [
+    "CHEMBL411",
+    "CHEMBL413",
+    "CHEMBL269732",
+    "CHEMBL19",
+    "CHEMBL420",
+    "CHEMBL421",
+    "CHEMBL425",
+    "CHEMBL30",
+    "CHEMBL430",
+    "CHEMBL38",
+    "CHEMBL464",
+    "CHEMBL476",
+    "CHEMBL494",
+    "CHEMBL495",
+    "CHEMBL267345",
+    "CHEMBL11662",
+    "CHEMBL528",
+    "CHEMBL530",
+    "CHEMBL535",
+    "CHEMBL547",
+    "CHEMBL548",
+    "CHEMBL15770",
+    "CHEMBL572",
+    "CHEMBL591",
+    "CHEMBL276568",
+    "CHEMBL606",
+    "CHEMBL626",
+    "CHEMBL705",
+    "CHEMBL24828",
+    "CHEMBL719",
+    "CHEMBL766",
+    "CHEMBL777",
+    "CHEMBL787",
+    "CHEMBL37744",
+    "CHEMBL813",
+    "CHEMBL814",
+    "CHEMBL815",
+    "CHEMBL290960",
+    "CHEMBL822",
+    "CHEMBL158",
+    "CHEMBL44354",
+    "CHEMBL846",
+    "CHEMBL855",
+    "CHEMBL43064",
+    "CHEMBL866",
+    "CHEMBL869",
+    "CHEMBL902",
+    "CHEMBL161",
+    "CHEMBL927",
+    "CHEMBL56337"
+   ]
+  },
+  "examples": {
+   "chiral tags only": [
+    {
+     "id": "CHEMBL6622",
+     "reference": "[C@@H](OC)([C@@H](C)O)[C@@H](C)O",
+     "running": "[C@H](OC)([C@@H](C)O)[C@@H](C)O"
+    },
+    {
+     "id": "CHEMBL23",
+     "reference": "C(C)(=O)O[C@@H](C)C",
+     "running": "C(C)(=O)O[C@H](C)C"
+    },
+    {
+     "id": "CHEMBL32",
+     "reference": "N(CC)[C@H](C)C",
+     "running": "N(CC)[C@@H](C)C"
+    },
+    {
+     "id": "CHEMBL61",
+     "reference": "C(c(c)c)(c(c)c)[C@@H](C)C",
+     "running": "C(c(c)c)(c(c)c)[C@H](C)C"
+    },
+    {
+     "id": "CHEMBL490",
+     "reference": "C(NC)[C@@H](C)C",
+     "running": "C(NC)[C@H](C)C"
+    }
+   ],
+   "double-bond marks, with or without chiral tags": [
+    {
+     "id": "CHEMBL411",
+     "reference": "C(\\CC)(=C(/CC)c(c)c)c(cc)cc",
+     "running": "C(/CC)(=C(\\CC)c(c)c)c(cc)cc"
+    },
+    {
+     "id": "CHEMBL413",
+     "reference": "C(/C=C(\\C)C)=C\\C=C",
+     "running": "C(/C=C(/C)C)=C\\C=C"
+    },
+    {
+     "id": "CHEMBL269732",
+     "reference": "C(=C(/C)C)\\C(C)C",
+     "running": "C(=C(\\C)C)/C(C)C"
+    },
+    {
+     "id": "CHEMBL19",
+     "reference": "N(\\C(C)=O)=c(/sc)n(C)n",
+     "running": "N(/C(C)=O)=c(\\sc)n(C)n"
+    },
+    {
+     "id": "CHEMBL420",
+     "reference": "C(=N/N)\\c(c)c",
+     "running": "C(=N\\N)/c(c)c"
+    }
+   ],
+   "the order in which the atoms of a fragment are written, with or without tags": [
+    {
+     "id": "CHEMBL406",
+     "reference": "C(=O)(NN(c)C)c(cc)cc",
+     "running": "C(=O)(NN(C)c)c(cc)cc"
+    },
+    {
+     "id": "CHEMBL417",
+     "reference": "C(C)(c)O",
+     "running": "C(c)(C)O"
+    },
+    {
+     "id": "CHEMBL422",
+     "reference": "C(CN(C)C)CN(c)c",
+     "running": "C(CN(c)c)CN(C)C"
+    },
+    {
+     "id": "CHEMBL452",
+     "reference": "N(c)C",
+     "running": "N(C)c"
+    },
+    {
+     "id": "CHEMBL46",
+     "reference": "C(c)(C)=O",
+     "running": "C(C)(c)=O"
+    }
+   ]
+  },
+  "how": {
+   "chiral tags only": 249,
+   "double-bond marks, with or without chiral tags": 168,
+   "other ways (the fragments differ)": 1,
+   "the order in which the atoms of a fragment are written, with or without tags": 217
+  },
+  "n_differ": 635,
+  "n_differ_other": 177,
+  "n_differ_stereo_annotated": 458,
+  "n_differ_with_double_bond_mark": 181,
+  "n_not_encoded": 0
+ },
+ "n_canonical_smiles_differ": 3,
+ "n_input_not_canonical": 3,
+ "n_molecules": 2110,
+ "n_stereo_annotated": 892,
+ "reference": {
+  "mapchiral": "0.0.7",
+  "mhfp": "1.9.6",
+  "python": "3.11.15",
+  "rdkit": "2025.09.3"
+ },
+ "running": {
+  "mapchiral": "0.0.7",
+  "mhfp": "1.9.6",
+  "python": "3.11.15",
+  "rdkit": "2026.09.3"
+ }
+}

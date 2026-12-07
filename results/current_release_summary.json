@@ -1,0 +1,25 @@
+{
+ "mapc": {
+  "changed_ids": [],
+  "n_changed": 0,
+  "n_changed_double_bond_stereo": 0,
+  "n_changed_stereo_annotated": 0,
+  "n_failed": 0,
+  "n_identical": 2110
+ },
+ "mhfp6": {
+  "changed_ids": [
+   "CHEMBL444633"
+  ],
+  "n_changed": 1,
+  "n_changed_double_bond_stereo": 1,
+  "n_changed_stereo_annotated": 1,
+  "n_failed": 0,
+  "n_identical": 2109
+ },
+ "n_canonical_stereo_flags_differ": 0,
+ "n_molecules": 2110,
+ "n_stereo_annotated": 892,
+ "new_release": "2026.09.2",
+ "old_release": "2026.03.6"
+}

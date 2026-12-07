@@ -1,0 +1,42 @@
+{
+ "by_group": {
+  "other": {
+   "double_bond_mark": {
+    "n": 97,
+    "n_changed": 52,
+    "n_restored_without_stereochem_done": 45,
+    "n_still_changed": 7
+   },
+   "no_double_bond_mark": {
+    "n": 1121,
+    "n_changed": 86,
+    "n_restored_without_stereochem_done": 0,
+    "n_still_changed": 86
+   }
+  },
+  "stereo_annotated": {
+   "double_bond_mark": {
+    "n": 90,
+    "n_changed": 90,
+    "n_restored_without_stereochem_done": 43,
+    "n_still_changed": 47
+   },
+   "no_double_bond_mark": {
+    "n": 802,
+    "n_changed": 802,
+    "n_restored_without_stereochem_done": 434,
+    "n_still_changed": 368
+   }
+  }
+ },
+ "n_molecules": 2110,
+ "n_with_baseline_features": {
+  "as_released": 1080,
+  "computed_props_cleared": 1602,
+  "computed_props_cleared_earlier_atom_order": 2110,
+  "earlier_function_port": 2110,
+  "stereochem_done_removed": 1602
+ },
+ "nicotine_fragment_smiles": "C([C@@H])C",
+ "rdkit": "2025.09.4"
+}

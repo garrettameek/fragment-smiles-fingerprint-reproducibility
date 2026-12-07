@@ -1,0 +1,138 @@
+{
+ "errors_running": {},
+ "findings": [
+  "MHFP6 features differ for 1030 of 2110 molecules (892 stereo-annotated, 138 other).",
+  "  704 differ in the order in which the atoms of a fragment are written, with or without tags.",
+  "  284 differ in chiral tags only.",
+  "  42 differ in double-bond marks, with or without chiral tags.",
+  "Cause: 1030 of 1030 are restored when each fragment is built by a port of pathToSubmol as it was before RDKit 2025.09.4 (pull request 8811), 522 of them by removing the _StereochemDone property from each fragment alone. These differences come from the reimplementation of pathToSubmol in RDKit 2025.09.4.",
+  "MAP4C features differ for 989 molecules (860 stereo-annotated, 129 other). Their cause was not tested.",
+  "Fingerprints, indexes and models stored under the reference environment should be recomputed before they are used with this one."
+ ],
+ "identical": false,
+ "mapc": {
+  "n_differ": 989,
+  "n_differ_other": 129,
+  "n_differ_stereo_annotated": 860,
+  "n_not_encoded": 0
+ },
+ "mhfp6": {
+  "cause": {
+   "n_not_restored": 0,
+   "n_not_restored_with_double_bond_mark": 0,
+   "n_restored_by_port_of_earlier_pathToSubmol": 1030,
+   "n_restored_by_removing_StereochemDone": 522,
+   "n_tested": 1030,
+   "not_restored_ids": []
+  },
+  "examples": {
+   "chiral tags only": [
+    {
+     "id": "CHEMBL6622",
+     "reference": "C(C)(C)O",
+     "running": "[C@@H]([C@@H])([C@@H])O"
+    },
+    {
+     "id": "CHEMBL29",
+     "reference": "C(=O)(Cc(c)c)N[C@@H](C)C",
+     "running": "C(=O)(Cc(c)c)N[C@@H]([C@H])C"
+    },
+    {
+     "id": "CHEMBL428",
+     "reference": "C(C(C)C)N(C)c",
+     "running": "C([C@@H]([C@H])[C@@H])N(C)c"
+    },
+    {
+     "id": "CHEMBL459",
+     "reference": "C(=O)(O)C(C)(C)N",
+     "running": "C(=O)(O)[C@](C)(C)N"
+    },
+    {
+     "id": "CHEMBL84",
+     "reference": "C(=O)(OC)C(C)(c)O",
+     "running": "C(=O)(OC)[C@](C)(c)O"
+    }
+   ],
+   "double-bond marks, with or without chiral tags": [
+    {
+     "id": "CHEMBL411",
+     "reference": "C(C)C(=C(C)c)c(c)c",
+     "running": "C(C)/C(=C(/C)c)c(c)c"
+    },
+    {
+     "id": "CHEMBL19",
+     "reference": "c(=N/C)(\\sc)n(C)n",
+     "running": "c(=N\\C)(\\sc)n(C)n"
+    },
+    {
+     "id": "CHEMBL30",
+     "reference": "C(=NC)(NC)NC",
+     "running": "C(=N\\C)(\\NC)NC"
+    },
+    {
+     "id": "CHEMBL430",
+     "reference": "C(\\CN)(=N\\O)C(C)C",
+     "running": "C(\\CN)(=N/O)C(C)C"
+    },
+    {
+     "id": "CHEMBL83",
+     "reference": "C(=C(C)c)(c(c)c)c(c)c",
+     "running": "C(=C(\\C)c)(\\c(c)c)c(c)c"
+    }
+   ],
+   "the order in which the atoms of a fragment are written, with or without tags": [
+    {
+     "id": "CHEMBL3",
+     "reference": "C1CCNC1",
+     "running": "[C@@H]1CCCN1"
+    },
+    {
+     "id": "CHEMBL403",
+     "reference": "C(=O)(O)[C@H](N(C)C)C(C)(C)S",
+     "running": "[C@@H](C(=O)O)(N([C@@H])C)C(C)(C)S"
+    },
+    {
+     "id": "CHEMBL404",
+     "reference": "C(=O)(O)[C@@H](C)N",
+     "running": "O=C(O)[C@@H]([C@])N"
+    },
+    {
+     "id": "CHEMBL406",
+     "reference": "C(=O)(NN(c)C)c(cc)cc",
+     "running": "C(=O)(NN(C)c)c(cc)cc"
+    },
+    {
+     "id": "CHEMBL413",
+     "reference": "C(/C=C(\\C)C)=C\\C=C",
+     "running": "C(=C/C=C)\\C=C(\\[C@@H])C"
+    }
+   ]
+  },
+  "how": {
+   "chiral tags only": 284,
+   "double-bond marks, with or without chiral tags": 42,
+   "the order in which the atoms of a fragment are written, with or without tags": 704
+  },
+  "n_differ": 1030,
+  "n_differ_other": 138,
+  "n_differ_stereo_annotated": 892,
+  "n_differ_with_double_bond_mark": 142,
+  "n_not_encoded": 0
+ },
+ "n_canonical_smiles_differ": 0,
+ "n_input_not_canonical": 0,
+ "n_molecules": 2110,
+ "n_stereo_annotated": 892,
+ "reference": {
+  "mapchiral": "0.0.7",
+  "mhfp": "1.9.6",
+  "python": "3.11.15",
+  "rdkit": "2025.09.3"
+ },
+ "running": {
+  "mapchiral": "0.0.7",
+  "mhfp": "1.9.6",
+  "python": "3.11.15",
+  "rdkit": "2025.09.4"
+ }
+}

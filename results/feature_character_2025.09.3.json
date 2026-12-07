@@ -1,0 +1,18 @@
+{
+ "J_with_mirror_image": {
+  "median": 0.5,
+  "n": 863,
+  "percentile_10": 0.306,
+  "percentile_90": 0.787
+ },
+ "fraction_of_features_with_tag": {
+  "median": 0.34,
+  "n": 892,
+  "percentile_10": 0.119,
+  "percentile_90": 0.571
+ },
+ "n_equal_to_mirror_image": 29,
+ "n_molecules": 2110,
+ "n_stereo_annotated": 892,
+ "rdkit": "2025.09.3"
+}

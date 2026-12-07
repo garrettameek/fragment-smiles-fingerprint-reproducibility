@@ -1,0 +1,6 @@
+key,n,old_n,old_pct,new_n,new_pct,old_J_median,new_J_median
+Aromatic F to Cl,84,0,0.0,0,0.0,0.727,0.732
+Aromatic Cl to Br,67,0,0.0,0,0.0,0.711,0.726
+Hydroxyl to methoxy,266,27,10.2,72,27.1,0.693,0.661
+Primary amine to N-methyl,116,3,2.6,19,16.4,0.77,0.748
+All,533,30,5.6,91,17.1,0.727,0.714

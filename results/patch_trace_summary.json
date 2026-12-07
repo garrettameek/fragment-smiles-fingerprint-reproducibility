@@ -1,0 +1,206 @@
+{
+ "changed_from_previous": {
+  "2025.09.4 -> 2025.09.5": {
+   "mapc": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2110
+   },
+   "mhfp6": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2110
+   }
+  },
+  "2025.09.5 -> 2025.09.6": {
+   "mapc": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2110
+   },
+   "mhfp6": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2110
+   }
+  },
+  "2025.09.6 -> 2026.03.1": {
+   "mapc": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2088
+   },
+   "mhfp6": {
+    "n_changed": 154,
+    "n_changed_double_bond_stereo": 154,
+    "n_changed_stereo_annotated": 68,
+    "n_encoded_in_both": 2077
+   }
+  },
+  "2026.03.1 -> 2026.03.2": {
+   "mapc": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2088
+   },
+   "mhfp6": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2077
+   }
+  },
+  "2026.03.2 -> 2026.03.3": {
+   "mapc": {
+    "n_changed": 25,
+    "n_changed_double_bond_stereo": 25,
+    "n_changed_stereo_annotated": 10,
+    "n_encoded_in_both": 2088
+   },
+   "mhfp6": {
+    "n_changed": 49,
+    "n_changed_double_bond_stereo": 49,
+    "n_changed_stereo_annotated": 23,
+    "n_encoded_in_both": 2077
+   }
+  },
+  "2026.03.3 -> 2026.03.4": {
+   "mapc": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2110
+   },
+   "mhfp6": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2110
+   }
+  },
+  "2026.03.4 -> 2026.03.5": {
+   "mapc": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2110
+   },
+   "mhfp6": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2110
+   }
+  },
+  "2026.03.5 -> 2026.03.6": {
+   "mapc": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2110
+   },
+   "mhfp6": {
+    "n_changed": 0,
+    "n_changed_double_bond_stereo": 0,
+    "n_changed_stereo_annotated": 0,
+    "n_encoded_in_both": 2110
+   }
+  }
+ },
+ "error_messages": {
+  "2026.03.1": {
+   "mapc": [
+    "bad bond stereo"
+   ],
+   "mhfp6": [
+    "bad bond stereo"
+   ]
+  },
+  "2026.03.2": {
+   "mapc": [
+    "bad bond stereo"
+   ],
+   "mhfp6": [
+    "bad bond stereo"
+   ]
+  }
+ },
+ "first_to_last": {
+  "mapc": {
+   "n_changed": 34,
+   "n_changed_double_bond_stereo": 34
+  },
+  "mhfp6": {
+   "n_changed": 187,
+   "n_changed_double_bond_stereo": 187
+  }
+ },
+ "n_double_bond_stereo": 187,
+ "n_failed": {
+  "2025.09.4": {
+   "mapc": 0,
+   "mhfp6": 0
+  },
+  "2025.09.5": {
+   "mapc": 0,
+   "mhfp6": 0
+  },
+  "2025.09.6": {
+   "mapc": 0,
+   "mhfp6": 0
+  },
+  "2026.03.1": {
+   "mapc": 22,
+   "mhfp6": 33
+  },
+  "2026.03.2": {
+   "mapc": 22,
+   "mhfp6": 33
+  },
+  "2026.03.3": {
+   "mapc": 0,
+   "mhfp6": 0
+  },
+  "2026.03.4": {
+   "mapc": 0,
+   "mhfp6": 0
+  },
+  "2026.03.5": {
+   "mapc": 0,
+   "mhfp6": 0
+  },
+  "2026.03.6": {
+   "mapc": 0,
+   "mhfp6": 0
+  }
+ },
+ "n_failed_with_double_bond_stereo": {
+  "2026.03.1": {
+   "mapc": 22,
+   "mhfp6": 33
+  },
+  "2026.03.2": {
+   "mapc": 22,
+   "mhfp6": 33
+  }
+ },
+ "n_molecules": 2110,
+ "n_stereo_annotated": 892,
+ "releases": [
+  "2025.09.4",
+  "2025.09.5",
+  "2025.09.6",
+  "2026.03.1",
+  "2026.03.2",
+  "2026.03.3",
+  "2026.03.4",
+  "2026.03.5",
+  "2026.03.6"
+ ]
+}

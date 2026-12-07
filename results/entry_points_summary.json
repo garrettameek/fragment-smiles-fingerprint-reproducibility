@@ -1,0 +1,30 @@
+{
+ "changed_between_releases": {
+  "shingling_from_mol": {
+   "n": 1030,
+   "n_other": 138,
+   "n_stereo_annotated": 892,
+   "pct": 48.8
+  },
+  "shingling_from_smiles": {
+   "n": 508,
+   "n_other": 93,
+   "n_stereo_annotated": 415,
+   "pct": 24.1
+  }
+ },
+ "n_entry_points_agree": {
+  "2025.09.3": {
+   "encode_equals_encode_mol": 2110,
+   "shingling_from_smiles_equals_shingling_from_mol": 2109
+  },
+  "2025.09.4": {
+   "encode_equals_encode_mol": 2110,
+   "shingling_from_smiles_equals_shingling_from_mol": 1166
+  }
+ },
+ "n_molecules": 2110,
+ "n_stereo_annotated": 892,
+ "new_release": "2025.09.4",
+ "old_release": "2025.09.3"
+}

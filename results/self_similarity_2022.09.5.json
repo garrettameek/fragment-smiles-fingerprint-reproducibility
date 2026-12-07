@@ -1,0 +1,8 @@
+{
+ "median_lowest_J_other": 0.965,
+ "median_lowest_J_stereo_annotated": 0.854,
+ "n_molecules": 500,
+ "n_other": 293,
+ "n_stereo_annotated": 207,
+ "rdkit": "2022.09.5"
+}

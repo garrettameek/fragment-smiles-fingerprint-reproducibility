@@ -1,0 +1,6 @@
+key,random_forest_stereo_annotated_same,random_forest_stereo_annotated_across,random_forest_stereo_annotated_rebuilt,random_forest_other_same,random_forest_other_across,random_forest_other_rebuilt,nearest_neighbors_stereo_annotated_same,nearest_neighbors_stereo_annotated_across,nearest_neighbors_stereo_annotated_rebuilt,nearest_neighbors_other_same,nearest_neighbors_other_across,nearest_neighbors_other_rebuilt
+MHFP6,0.9085,0.8219,0.9039,0.9045,0.9041,0.902,0.869,0.8536,0.8637,0.882,0.8803,0.8845
+MAP4C,0.8946,0.8491,0.8947,0.8942,0.8932,0.8926,0.8792,0.8658,0.8741,0.8844,0.8846,0.883
+MAP4,0.8822,0.8813,0.8813,0.8966,0.8962,0.8966,0.876,0.8772,0.8761,0.8874,0.8864,0.8868
+"Morgan, radius 2, chirality",0.9076,0.9076,0.9076,0.906,0.906,0.906,0.8732,0.8732,0.8732,0.8828,0.8828,0.8828
+"Morgan, radius 2, chirality, across 2024.09.3",0.9085,0.8957,0.9076,0.9056,0.9056,0.906,0.8759,0.8727,0.8732,0.8809,0.8809,0.8828

@@ -1,0 +1,11 @@
+key,old,new
+"(a) methyl C, 1",CC,C[C@H]
+"methyl C, 2",CC(C)N,C[C@@H](C)N
+"stereocenter, 1",C(C)(C)N,[C@H](C)(C)N
+"N, 1",NC,N[C@H]
+"N, 2",NC(C)C,N[C@@H](C)C
+"CH_2, 1",C(C)c,C([C@H])c
+"ring C bearing the chain, 2",c(cc)(cc)CC,c(cc)(cc)C[C@H]
+"ring C next to it, 3",c1ccccc1CC,c1ccccc1C[C@H]
+"(b) carbonyl C, 1",C(c)(C)=O,C(C)(c)=O
+"carbonyl O, 2",O=C(c)C,O=C(C)c

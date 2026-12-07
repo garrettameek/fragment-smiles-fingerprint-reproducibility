@@ -1,0 +1,14 @@
+{
+ "exception_messages": [],
+ "n_fragments": 17924,
+ "n_fragments_by_kind": {
+  "other_raised": 0,
+  "other_written": 17924,
+  "stereo_label_without_atoms_raised": 0,
+  "stereo_label_without_atoms_written": 0
+ },
+ "n_molecules_raising": 0,
+ "n_molecules_with_double_bond_stereo": 187,
+ "n_molecules_with_stereo_label_without_atoms": 0,
+ "rdkit": "2025.09.3"
+}

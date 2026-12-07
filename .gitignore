@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.pytest_cache/
+build/
+results/features_*.json.gz
+*.log

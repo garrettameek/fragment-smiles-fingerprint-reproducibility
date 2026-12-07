@@ -1,0 +1,12 @@
+C[C@H](N)Cc1ccccc1	dexamphetamine
+C[C@@H](N)Cc1ccccc1	levamphetamine
+CN1CCC[C@H]1c1cccnc1	nicotine
+C[C@H](N)C(=O)O	alanine
+CC1=CC(=O)c2ccccc2C1=O	menadione
+CC(=O)Oc1ccccc1C(=O)O	aspirin
+Cn1c(=O)c2c(ncn2C)n(C)c1=O	caffeine
+CC(C)Cc1ccc(C(C)C(=O)O)cc1	ibuprofen
+O=C(O)/C=C/c1ccccc1	cinnamic_acid
+c1ccccc1	benzene
+CCO	ethanol
+CCCCCC	hexane

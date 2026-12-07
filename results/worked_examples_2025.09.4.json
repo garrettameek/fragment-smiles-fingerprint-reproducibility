@@ -1,0 +1,573 @@
+{
+ "examples": {
+  "dexamphetamine_a": {
+   "canonical_smiles": "C[C@H](N)Cc1ccccc1",
+   "environments": {
+    "rank0_r1": [
+     "C",
+     "C[C@H]"
+    ],
+    "rank0_r2": [
+     "C",
+     "C[C@@H](C)N"
+    ],
+    "rank0_r3": [
+     "C",
+     "C[C@H](N)Cc"
+    ],
+    "rank1_r1": [
+     "N",
+     "N[C@H]"
+    ],
+    "rank1_r2": [
+     "N",
+     "N[C@@H](C)C"
+    ],
+    "rank1_r3": [
+     "N",
+     "N[C@@H](C)Cc"
+    ],
+    "rank2_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank2_r2": [
+     "C",
+     "c(cc)cc"
+    ],
+    "rank2_r3": [
+     "C",
+     "c1ccccc1"
+    ],
+    "rank3_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank3_r2": [
+     "C",
+     "c(cc)cc"
+    ],
+    "rank3_r3": [
+     "C",
+     "c1cccc(C)c1"
+    ],
+    "rank4_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank4_r2": [
+     "C",
+     "c(cc)cc"
+    ],
+    "rank4_r3": [
+     "C",
+     "c1cccc(C)c1"
+    ],
+    "rank5_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank5_r2": [
+     "C",
+     "c(cc)c(c)C"
+    ],
+    "rank5_r3": [
+     "C",
+     "c1ccccc1C[C@H]"
+    ],
+    "rank6_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank6_r2": [
+     "C",
+     "c(cc)c(c)C"
+    ],
+    "rank6_r3": [
+     "C",
+     "c1ccccc1C[C@H]"
+    ],
+    "rank7_r1": [
+     "C",
+     "C([C@H])c"
+    ],
+    "rank7_r2": [
+     "C",
+     "C(c(c)c)[C@H](C)N"
+    ],
+    "rank7_r3": [
+     "C",
+     "C(c(cc)cc)[C@H](C)N"
+    ],
+    "rank8_r1": [
+     "C",
+     "c(c)(c)C"
+    ],
+    "rank8_r2": [
+     "C",
+     "c(cc)(cc)C[C@H]"
+    ],
+    "rank8_r3": [
+     "C",
+     "c1(C[C@H](C)N)ccccc1"
+    ],
+    "rank9_r1": [
+     "C",
+     "[C@H](C)(C)N"
+    ],
+    "rank9_r2": [
+     "C",
+     "[C@@H](C)(N)Cc"
+    ],
+    "rank9_r3": [
+     "C",
+     "[C@@H](C)(N)Cc(c)c"
+    ]
+   },
+   "features": [
+    "C([C@H])c",
+    "C(c(c)c)[C@H](C)N",
+    "C(c(cc)cc)[C@H](C)N",
+    "C[C@@H](C)N",
+    "C[C@H]",
+    "C[C@H](N)Cc",
+    "N[C@@H](C)C",
+    "N[C@@H](C)Cc",
+    "N[C@H]",
+    "[C@@H](C)(N)Cc",
+    "[C@@H](C)(N)Cc(c)c",
+    "[C@H](C)(C)N",
+    "c(c)(c)C",
+    "c(c)c",
+    "c(cc)(cc)C[C@H]",
+    "c(cc)c(c)C",
+    "c(cc)cc",
+    "c1(C[C@H](C)N)ccccc1",
+    "c1cccc(C)c1",
+    "c1ccccc1",
+    "c1ccccc1C[C@H]"
+   ],
+   "features_canonical_input": [
+    "C([C@H])c",
+    "C(c(c)c)[C@H](C)N",
+    "C(c(cc)cc)[C@H](C)N",
+    "C[C@@H](C)N",
+    "C[C@H]",
+    "C[C@H](N)Cc",
+    "N[C@@H](C)C",
+    "N[C@@H](C)Cc",
+    "N[C@H]",
+    "[C@@H](C)(N)Cc",
+    "[C@@H](C)(N)Cc(c)c",
+    "[C@H](C)(C)N",
+    "c(c)(c)C",
+    "c(c)c",
+    "c(cc)(cc)C[C@H]",
+    "c(cc)c(c)C",
+    "c(cc)cc",
+    "c1(C[C@H](C)N)ccccc1",
+    "c1cccc(C)c1",
+    "c1ccccc1",
+    "c1ccccc1C[C@H]"
+   ],
+   "smiles": "C[C@H](N)Cc1ccccc1"
+  },
+  "dexamphetamine_b": {
+   "canonical_smiles": "C[C@H](N)Cc1ccccc1",
+   "environments": {
+    "rank0_r1": [
+     "C",
+     "C[C@@H]"
+    ],
+    "rank0_r2": [
+     "C",
+     "C[C@@H](C)N"
+    ],
+    "rank0_r3": [
+     "C",
+     "C[C@H](N)Cc"
+    ],
+    "rank1_r1": [
+     "N",
+     "N[C@@H]"
+    ],
+    "rank1_r2": [
+     "N",
+     "N[C@@H](C)C"
+    ],
+    "rank1_r3": [
+     "N",
+     "N[C@@H](C)Cc"
+    ],
+    "rank2_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank2_r2": [
+     "C",
+     "c(cc)cc"
+    ],
+    "rank2_r3": [
+     "C",
+     "c1ccccc1"
+    ],
+    "rank3_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank3_r2": [
+     "C",
+     "c(cc)cc"
+    ],
+    "rank3_r3": [
+     "C",
+     "c1cccc(C)c1"
+    ],
+    "rank4_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank4_r2": [
+     "C",
+     "c(cc)cc"
+    ],
+    "rank4_r3": [
+     "C",
+     "c1cccc(C)c1"
+    ],
+    "rank5_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank5_r2": [
+     "C",
+     "c(cc)c(c)C"
+    ],
+    "rank5_r3": [
+     "C",
+     "c1ccccc1C[C@@H]"
+    ],
+    "rank6_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank6_r2": [
+     "C",
+     "c(cc)c(c)C"
+    ],
+    "rank6_r3": [
+     "C",
+     "c1ccccc1C[C@@H]"
+    ],
+    "rank7_r1": [
+     "C",
+     "C([C@@H])c"
+    ],
+    "rank7_r2": [
+     "C",
+     "C(c(c)c)[C@H](C)N"
+    ],
+    "rank7_r3": [
+     "C",
+     "C(c(cc)cc)[C@H](C)N"
+    ],
+    "rank8_r1": [
+     "C",
+     "c(c)(c)C"
+    ],
+    "rank8_r2": [
+     "C",
+     "c(cc)(cc)C[C@@H]"
+    ],
+    "rank8_r3": [
+     "C",
+     "c1(C[C@H](C)N)ccccc1"
+    ],
+    "rank9_r1": [
+     "C",
+     "[C@H](C)(C)N"
+    ],
+    "rank9_r2": [
+     "C",
+     "[C@@H](C)(N)Cc"
+    ],
+    "rank9_r3": [
+     "C",
+     "[C@@H](C)(N)Cc(c)c"
+    ]
+   },
+   "features": [
+    "C([C@@H])c",
+    "C(c(c)c)[C@H](C)N",
+    "C(c(cc)cc)[C@H](C)N",
+    "C[C@@H]",
+    "C[C@@H](C)N",
+    "C[C@H](N)Cc",
+    "N[C@@H]",
+    "N[C@@H](C)C",
+    "N[C@@H](C)Cc",
+    "[C@@H](C)(N)Cc",
+    "[C@@H](C)(N)Cc(c)c",
+    "[C@H](C)(C)N",
+    "c(c)(c)C",
+    "c(c)c",
+    "c(cc)(cc)C[C@@H]",
+    "c(cc)c(c)C",
+    "c(cc)cc",
+    "c1(C[C@H](C)N)ccccc1",
+    "c1cccc(C)c1",
+    "c1ccccc1",
+    "c1ccccc1C[C@@H]"
+   ],
+   "features_canonical_input": [
+    "C([C@H])c",
+    "C(c(c)c)[C@H](C)N",
+    "C(c(cc)cc)[C@H](C)N",
+    "C[C@@H](C)N",
+    "C[C@H]",
+    "C[C@H](N)Cc",
+    "N[C@@H](C)C",
+    "N[C@@H](C)Cc",
+    "N[C@H]",
+    "[C@@H](C)(N)Cc",
+    "[C@@H](C)(N)Cc(c)c",
+    "[C@H](C)(C)N",
+    "c(c)(c)C",
+    "c(c)c",
+    "c(cc)(cc)C[C@H]",
+    "c(cc)c(c)C",
+    "c(cc)cc",
+    "c1(C[C@H](C)N)ccccc1",
+    "c1cccc(C)c1",
+    "c1ccccc1",
+    "c1ccccc1C[C@H]"
+   ],
+   "smiles": "N[C@@H](C)Cc1ccccc1"
+  },
+  "menadione": {
+   "canonical_smiles": "CC1=CC(=O)c2ccccc2C1=O",
+   "environments": {
+    "rank0_r1": [
+     "C",
+     "CC"
+    ],
+    "rank0_r2": [
+     "C",
+     "CC(=C)C"
+    ],
+    "rank0_r3": [
+     "C",
+     "CC(=CC)C(c)=O"
+    ],
+    "rank10_r1": [
+     "C",
+     "C(=C)(C)C"
+    ],
+    "rank10_r2": [
+     "C",
+     "C(C)(=CC)C(c)=O"
+    ],
+    "rank10_r3": [
+     "C",
+     "C1(C)=CC(=O)cc(c)C1=O"
+    ],
+    "rank11_r1": [
+     "C",
+     "c(c)(c)C"
+    ],
+    "rank11_r2": [
+     "C",
+     "c(cc)(C(C)=O)c(c)C"
+    ],
+    "rank11_r3": [
+     "C",
+     "c12ccccc1C(=O)C=CC2=O"
+    ],
+    "rank12_r1": [
+     "C",
+     "c(c)(c)C"
+    ],
+    "rank12_r2": [
+     "C",
+     "c(cc)(C(C)=O)c(c)C"
+    ],
+    "rank12_r3": [
+     "C",
+     "c12ccccc1C(=O)C=C(C)C2=O"
+    ],
+    "rank1_r1": [
+     "O",
+     "O=C"
+    ],
+    "rank1_r2": [
+     "O",
+     "O=C(C)c"
+    ],
+    "rank1_r3": [
+     "O",
+     "O=C(C=C)c(c)c"
+    ],
+    "rank2_r1": [
+     "O",
+     "O=C"
+    ],
+    "rank2_r2": [
+     "O",
+     "O=C(C)c"
+    ],
+    "rank2_r3": [
+     "O",
+     "O=C(C(=C)C)c(c)c"
+    ],
+    "rank3_r1": [
+     "C",
+     "C(=C)C"
+    ],
+    "rank3_r2": [
+     "C",
+     "C(C(c)=O)=C(C)C"
+    ],
+    "rank3_r3": [
+     "C",
+     "C1=C(C)C(=O)cc(c)C1=O"
+    ],
+    "rank4_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank4_r2": [
+     "C",
+     "c(cc)cc"
+    ],
+    "rank4_r3": [
+     "C",
+     "c1cccc(C)c1"
+    ],
+    "rank5_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank5_r2": [
+     "C",
+     "c(cc)cc"
+    ],
+    "rank5_r3": [
+     "C",
+     "c1cccc(C)c1"
+    ],
+    "rank6_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank6_r2": [
+     "C",
+     "c(cc)c(c)C"
+    ],
+    "rank6_r3": [
+     "C",
+     "c1cccc(C)c1C(C)=O"
+    ],
+    "rank7_r1": [
+     "C",
+     "c(c)c"
+    ],
+    "rank7_r2": [
+     "C",
+     "c(cc)c(c)C"
+    ],
+    "rank7_r3": [
+     "C",
+     "c1cccc(C)c1C(C)=O"
+    ],
+    "rank8_r1": [
+     "C",
+     "C(C)(c)=O"
+    ],
+    "rank8_r2": [
+     "C",
+     "C(=O)(C=C)c(c)c"
+    ],
+    "rank8_r3": [
+     "C",
+     "C1(=O)C=C(C)Cc(c)c1cc"
+    ],
+    "rank9_r1": [
+     "C",
+     "C(C)(c)=O"
+    ],
+    "rank9_r2": [
+     "C",
+     "C(=O)(C(=C)C)c(c)c"
+    ],
+    "rank9_r3": [
+     "C",
+     "C1(=O)C(C)=CCc(c)c1cc"
+    ]
+   },
+   "features": [
+    "C(=C)(C)C",
+    "C(=C)C",
+    "C(=O)(C(=C)C)c(c)c",
+    "C(=O)(C=C)c(c)c",
+    "C(C(c)=O)=C(C)C",
+    "C(C)(=CC)C(c)=O",
+    "C(C)(c)=O",
+    "C1(=O)C(C)=CCc(c)c1cc",
+    "C1(=O)C=C(C)Cc(c)c1cc",
+    "C1(C)=CC(=O)cc(c)C1=O",
+    "C1=C(C)C(=O)cc(c)C1=O",
+    "C1=CCccC1",
+    "CC",
+    "CC(=C)C",
+    "CC(=CC)C(c)=O",
+    "O=C",
+    "O=C(C(=C)C)c(c)c",
+    "O=C(C)c",
+    "O=C(C=C)c(c)c",
+    "c(c)(c)C",
+    "c(c)c",
+    "c(cc)(C(C)=O)c(c)C",
+    "c(cc)c(c)C",
+    "c(cc)cc",
+    "c12ccccc1C(=O)C=C(C)C2=O",
+    "c12ccccc1C(=O)C=CC2=O",
+    "c1cccc(C)c1",
+    "c1cccc(C)c1C(C)=O",
+    "c1ccccc1"
+   ],
+   "features_canonical_input": [
+    "C(=C)(C)C",
+    "C(=C)C",
+    "C(=O)(C(=C)C)c(c)c",
+    "C(=O)(C=C)c(c)c",
+    "C(C(c)=O)=C(C)C",
+    "C(C)(=CC)C(c)=O",
+    "C(C)(c)=O",
+    "C1(=O)C(C)=CCc(c)c1cc",
+    "C1(=O)C=C(C)Cc(c)c1cc",
+    "C1(C)=CC(=O)cc(c)C1=O",
+    "C1=C(C)C(=O)cc(c)C1=O",
+    "C1=CCccC1",
+    "CC",
+    "CC(=C)C",
+    "CC(=CC)C(c)=O",
+    "O=C",
+    "O=C(C(=C)C)c(c)c",
+    "O=C(C)c",
+    "O=C(C=C)c(c)c",
+    "c(c)(c)C",
+    "c(c)c",
+    "c(cc)(C(C)=O)c(c)C",
+    "c(cc)c(c)C",
+    "c(cc)cc",
+    "c12ccccc1C(=O)C=C(C)C2=O",
+    "c12ccccc1C(=O)C=CC2=O",
+    "c1cccc(C)c1",
+    "c1cccc(C)c1C(C)=O",
+    "c1ccccc1"
+   ],
+   "smiles": "CC1=CC(=O)c2ccccc2C1=O"
+  }
+ },
+ "rdkit": "2025.09.4"
+}

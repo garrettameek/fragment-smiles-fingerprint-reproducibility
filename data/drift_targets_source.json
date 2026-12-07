@@ -1,0 +1,65 @@
+{
+ "chembl_db_version": "ChEMBL_37",
+ "chembl_release_date": "2026-05-01",
+ "retrieved": "2026-11-20",
+ "active_threshold_pchembl": 6.0,
+ "query": "activity: target_chembl_id, standard_type in (IC50, Ki), standard_relation '=', pchembl_value not null",
+ "targets": {
+  "CHEMBL233": {
+   "name": "Mu-type opioid receptor",
+   "organism": "Homo sapiens",
+   "activity_records": 8476,
+   "compounds": 6105,
+   "active": 4768
+  },
+  "CHEMBL243": {
+   "name": "Human immunodeficiency virus type 1 protease",
+   "organism": "Human immunodeficiency virus 1",
+   "activity_records": 6309,
+   "compounds": 4666,
+   "active": 3988
+  },
+  "CHEMBL204": {
+   "name": "Prothrombin",
+   "organism": "Homo sapiens",
+   "activity_records": 6435,
+   "compounds": 4971,
+   "active": 3013
+  },
+  "CHEMBL284": {
+   "name": "Dipeptidyl peptidase 4",
+   "organism": "Homo sapiens",
+   "activity_records": 5362,
+   "compounds": 3647,
+   "active": 3043
+  },
+  "CHEMBL4822": {
+   "name": "Beta-secretase 1",
+   "organism": "Homo sapiens",
+   "activity_records": 15255,
+   "compounds": 9895,
+   "active": 7273
+  },
+  "CHEMBL2034": {
+   "name": "Glucocorticoid receptor",
+   "organism": "Homo sapiens",
+   "activity_records": 4739,
+   "compounds": 2929,
+   "active": 2565
+  },
+  "CHEMBL203": {
+   "name": "Epidermal growth factor receptor",
+   "organism": "Homo sapiens",
+   "activity_records": 20039,
+   "compounds": 10862,
+   "active": 8202
+  },
+  "CHEMBL279": {
+   "name": "Vascular endothelial growth factor receptor 2",
+   "organism": "Homo sapiens",
+   "activity_records": 14210,
+   "compounds": 10277,
+   "active": 7940
+  }
+ }
+}

@@ -1,0 +1,7 @@
+key,stereo_annotated,other
+"J_v,v' of a query, median",0.542,1.0
+"Feature set identical to its own entry, % of queries",0.0,82.5
+"Own entry ranked first, % of queries",96.3,100.0
+"Nearest neighbors shared with a 2025.09.3 query, mean of ten",6.49,9.87
+"All ten nearest neighbors shared, % of queries",9.3,91.1
+"Own entry returned by the LSH forest, % of queries",92.0,100.0

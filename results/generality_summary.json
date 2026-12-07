@@ -1,0 +1,332 @@
+{
+ "changed_from_previous": {
+  "2023.09.6": {
+   "map4": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "mapc": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "mhfp6": {
+    "n": 1,
+    "n_other": 0,
+    "n_stereo_annotated": 1,
+    "pct": 0.0
+   },
+   "morgan": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "morgan_chiral": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   }
+  },
+  "2024.09.6": {
+   "map4": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "mapc": {
+    "n": 7,
+    "n_other": 0,
+    "n_stereo_annotated": 7,
+    "pct": 0.3
+   },
+   "mhfp6": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "morgan": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "morgan_chiral": {
+    "n": 537,
+    "n_other": 0,
+    "n_stereo_annotated": 537,
+    "pct": 25.5
+   }
+  },
+  "2025.03.6": {
+   "map4": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "mapc": {
+    "n": 77,
+    "n_other": 0,
+    "n_stereo_annotated": 77,
+    "pct": 3.6
+   },
+   "mhfp6": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "morgan": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "morgan_chiral": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   }
+  },
+  "2025.09.3": {
+   "map4": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "mapc": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "mhfp6": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "morgan": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "morgan_chiral": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   }
+  },
+  "2025.09.4": {
+   "map4": {
+    "n": 166,
+    "n_other": 84,
+    "n_stereo_annotated": 82,
+    "pct": 7.9
+   },
+   "mapc": {
+    "n": 989,
+    "n_other": 129,
+    "n_stereo_annotated": 860,
+    "pct": 46.9
+   },
+   "mhfp6": {
+    "n": 1030,
+    "n_other": 138,
+    "n_stereo_annotated": 892,
+    "pct": 48.8
+   },
+   "morgan": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "morgan_chiral": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   }
+  },
+  "2025.09.6": {
+   "map4": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "mapc": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "mhfp6": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "morgan": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "morgan_chiral": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   }
+  },
+  "2026.03.6": {
+   "map4": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "mapc": {
+    "n": 34,
+    "n_other": 15,
+    "n_stereo_annotated": 19,
+    "pct": 1.6
+   },
+   "mhfp6": {
+    "n": 187,
+    "n_other": 97,
+    "n_stereo_annotated": 90,
+    "pct": 8.9
+   },
+   "morgan": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "morgan_chiral": {
+    "n": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   }
+  }
+ },
+ "n_mapc_errors": {
+  "2022.09.5": 0,
+  "2023.09.6": 0,
+  "2024.09.6": 0,
+  "2025.03.6": 0,
+  "2025.09.3": 0,
+  "2025.09.4": 0,
+  "2025.09.6": 0,
+  "2026.03.6": 0
+ },
+ "n_molecules": 2110,
+ "n_order_dependent": {
+  "2022.09.5": {
+   "map4": {
+    "as_given": 291,
+    "canonical_input": 0
+   },
+   "mapc": {
+    "as_given": 340,
+    "canonical_input": 0
+   }
+  },
+  "2023.09.6": {
+   "map4": {
+    "as_given": 291,
+    "canonical_input": 0
+   },
+   "mapc": {
+    "as_given": 340,
+    "canonical_input": 0
+   }
+  },
+  "2024.09.6": {
+   "map4": {
+    "as_given": 291,
+    "canonical_input": 0
+   },
+   "mapc": {
+    "as_given": 340,
+    "canonical_input": 0
+   }
+  },
+  "2025.03.6": {
+   "map4": {
+    "as_given": 291,
+    "canonical_input": 0
+   },
+   "mapc": {
+    "as_given": 340,
+    "canonical_input": 0
+   }
+  },
+  "2025.09.3": {
+   "map4": {
+    "as_given": 291,
+    "canonical_input": 0
+   },
+   "mapc": {
+    "as_given": 340,
+    "canonical_input": 0
+   }
+  },
+  "2025.09.4": {
+   "map4": {
+    "as_given": 292,
+    "canonical_input": 0
+   },
+   "mapc": {
+    "as_given": 359,
+    "canonical_input": 0
+   }
+  },
+  "2025.09.6": {
+   "map4": {
+    "as_given": 292,
+    "canonical_input": 0
+   },
+   "mapc": {
+    "as_given": 359,
+    "canonical_input": 0
+   }
+  },
+  "2026.03.6": {
+   "map4": {
+    "as_given": 292,
+    "canonical_input": 0
+   },
+   "mapc": {
+    "as_given": 358,
+    "canonical_input": 0
+   }
+  }
+ },
+ "n_stereo_annotated": 892,
+ "releases": [
+  "2022.09.5",
+  "2023.09.6",
+  "2024.09.6",
+  "2025.03.6",
+  "2025.09.3",
+  "2025.09.4",
+  "2025.09.6",
+  "2026.03.6"
+ ]
+}

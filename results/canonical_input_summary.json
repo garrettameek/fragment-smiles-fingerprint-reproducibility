@@ -1,0 +1,168 @@
+{
+ "changed_with_canonical_input": {
+  "2025.09.3 -> 2025.09.4": {
+   "map4": {
+    "n": 166,
+    "n_double_bond_stereo": 12,
+    "n_other": 84,
+    "n_stereo_annotated": 82,
+    "pct": 7.9
+   },
+   "mapc": {
+    "n": 989,
+    "n_double_bond_stereo": 142,
+    "n_other": 129,
+    "n_stereo_annotated": 860,
+    "pct": 46.9
+   },
+   "mhfp6": {
+    "n": 1030,
+    "n_double_bond_stereo": 142,
+    "n_other": 138,
+    "n_stereo_annotated": 892,
+    "pct": 48.8
+   },
+   "mhfp6_computed_props_cleared": {
+    "n": 508,
+    "n_double_bond_stereo": 54,
+    "n_other": 93,
+    "n_stereo_annotated": 415,
+    "pct": 24.1
+   }
+  },
+  "2025.09.4 -> 2026.03.6": {
+   "map4": {
+    "n": 0,
+    "n_double_bond_stereo": 0,
+    "n_other": 0,
+    "n_stereo_annotated": 0,
+    "pct": 0.0
+   },
+   "mapc": {
+    "n": 34,
+    "n_double_bond_stereo": 34,
+    "n_other": 15,
+    "n_stereo_annotated": 19,
+    "pct": 1.6
+   },
+   "mhfp6": {
+    "n": 187,
+    "n_double_bond_stereo": 187,
+    "n_other": 97,
+    "n_stereo_annotated": 90,
+    "pct": 8.9
+   },
+   "mhfp6_computed_props_cleared": {
+    "n": 181,
+    "n_double_bond_stereo": 181,
+    "n_other": 91,
+    "n_stereo_annotated": 90,
+    "pct": 8.6
+   }
+  }
+ },
+ "per_release": {
+  "2025.09.3": {
+   "n_failed_with_canonical_input": {
+    "map4": 0,
+    "mapc": 0,
+    "mhfp6": 0
+   },
+   "n_failed_with_double_bond_stereo": {
+    "map4": 0,
+    "mapc": 0,
+    "mhfp6": 0
+   },
+   "n_given_is_canonical": 2110,
+   "n_molecules": 2110,
+   "n_same_features_from_given_and_canonical": {
+    "map4": 2110,
+    "mapc": 2110,
+    "mhfp6": 2110
+   }
+  },
+  "2025.09.4": {
+   "n_failed_with_canonical_input": {
+    "map4": 0,
+    "mapc": 0,
+    "mhfp6": 0
+   },
+   "n_failed_with_double_bond_stereo": {
+    "map4": 0,
+    "mapc": 0,
+    "mhfp6": 0
+   },
+   "n_given_is_canonical": 2110,
+   "n_molecules": 2110,
+   "n_same_features_from_given_and_canonical": {
+    "map4": 2110,
+    "mapc": 2110,
+    "mhfp6": 2110
+   }
+  },
+  "2026.03.1": {
+   "n_failed_with_canonical_input": {
+    "map4": 10,
+    "mapc": 22,
+    "mhfp6": 33
+   },
+   "n_failed_with_double_bond_stereo": {
+    "map4": 10,
+    "mapc": 22,
+    "mhfp6": 33
+   },
+   "n_given_is_canonical": 2107,
+   "n_molecules": 2110,
+   "n_same_features_from_given_and_canonical": {
+    "map4": 2110,
+    "mapc": 2110,
+    "mhfp6": 2110
+   }
+  },
+  "2026.03.2": {
+   "n_failed_with_canonical_input": {
+    "map4": 10,
+    "mapc": 22,
+    "mhfp6": 33
+   },
+   "n_failed_with_double_bond_stereo": {
+    "map4": 10,
+    "mapc": 22,
+    "mhfp6": 33
+   },
+   "n_given_is_canonical": 2107,
+   "n_molecules": 2110,
+   "n_same_features_from_given_and_canonical": {
+    "map4": 2110,
+    "mapc": 2110,
+    "mhfp6": 2110
+   }
+  },
+  "2026.03.6": {
+   "n_failed_with_canonical_input": {
+    "map4": 0,
+    "mapc": 0,
+    "mhfp6": 0
+   },
+   "n_failed_with_double_bond_stereo": {
+    "map4": 0,
+    "mapc": 0,
+    "mhfp6": 0
+   },
+   "n_given_is_canonical": 2107,
+   "n_molecules": 2110,
+   "n_same_features_from_given_and_canonical": {
+    "map4": 2110,
+    "mapc": 2110,
+    "mhfp6": 2110
+   }
+  }
+ },
+ "releases": [
+  "2025.09.3",
+  "2025.09.4",
+  "2026.03.1",
+  "2026.03.2",
+  "2026.03.6"
+ ]
+}

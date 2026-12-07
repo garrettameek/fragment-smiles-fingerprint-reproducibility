@@ -1,0 +1,190 @@
+{
+ "across_releases": {
+  "dexamphetamine_a": {
+   "J": 0.448,
+   "J_canonical_input": 0.448,
+   "differing_environments": {
+    "rank0_r1": [
+     "C",
+     "CC",
+     "C[C@H]"
+    ],
+    "rank0_r2": [
+     "C",
+     "CC(C)N",
+     "C[C@@H](C)N"
+    ],
+    "rank1_r1": [
+     "N",
+     "NC",
+     "N[C@H]"
+    ],
+    "rank1_r2": [
+     "N",
+     "NC(C)C",
+     "N[C@@H](C)C"
+    ],
+    "rank5_r3": [
+     "C",
+     "c1ccccc1CC",
+     "c1ccccc1C[C@H]"
+    ],
+    "rank6_r3": [
+     "C",
+     "c1ccccc1CC",
+     "c1ccccc1C[C@H]"
+    ],
+    "rank7_r1": [
+     "C",
+     "C(C)c",
+     "C([C@H])c"
+    ],
+    "rank8_r2": [
+     "C",
+     "c(cc)(cc)CC",
+     "c(cc)(cc)C[C@H]"
+    ],
+    "rank9_r1": [
+     "C",
+     "C(C)(C)N",
+     "[C@H](C)(C)N"
+    ]
+   },
+   "input_is_canonical": {
+    "new": true,
+    "old": true
+   },
+   "n_features_new": 21,
+   "n_features_old": 21,
+   "n_features_only_old": 8
+  },
+  "dexamphetamine_b": {
+   "J": 0.448,
+   "J_canonical_input": 0.448,
+   "differing_environments": {
+    "rank0_r1": [
+     "C",
+     "CC",
+     "C[C@@H]"
+    ],
+    "rank0_r2": [
+     "C",
+     "CC(C)N",
+     "C[C@@H](C)N"
+    ],
+    "rank1_r1": [
+     "N",
+     "NC",
+     "N[C@@H]"
+    ],
+    "rank1_r2": [
+     "N",
+     "NC(C)C",
+     "N[C@@H](C)C"
+    ],
+    "rank5_r3": [
+     "C",
+     "c1ccccc1CC",
+     "c1ccccc1C[C@@H]"
+    ],
+    "rank6_r3": [
+     "C",
+     "c1ccccc1CC",
+     "c1ccccc1C[C@@H]"
+    ],
+    "rank7_r1": [
+     "C",
+     "C(C)c",
+     "C([C@@H])c"
+    ],
+    "rank8_r2": [
+     "C",
+     "c(cc)(cc)CC",
+     "c(cc)(cc)C[C@@H]"
+    ],
+    "rank9_r1": [
+     "C",
+     "C(C)(C)N",
+     "[C@H](C)(C)N"
+    ]
+   },
+   "input_is_canonical": {
+    "new": false,
+    "old": false
+   },
+   "n_features_new": 21,
+   "n_features_old": 21,
+   "n_features_only_old": 8
+  },
+  "menadione": {
+   "J": 0.935,
+   "J_canonical_input": 0.935,
+   "differing_environments": {
+    "rank2_r2": [
+     "O",
+     "O=C(c)C",
+     "O=C(C)c"
+    ],
+    "rank9_r1": [
+     "C",
+     "C(c)(C)=O",
+     "C(C)(c)=O"
+    ]
+   },
+   "input_is_canonical": {
+    "new": true,
+    "old": true
+   },
+   "n_features_new": 29,
+   "n_features_old": 31,
+   "n_features_only_old": 2
+  }
+ },
+ "new": "2025.09.4",
+ "old": "2025.09.3",
+ "within_release": {
+  "dexamphetamine_a|dexamphetamine_b|new": {
+   "J": 0.615,
+   "J_canonical_input": 1.0,
+   "differing_environments": {
+    "rank0_r1": [
+     "C",
+     "C[C@H]",
+     "C[C@@H]"
+    ],
+    "rank1_r1": [
+     "N",
+     "N[C@H]",
+     "N[C@@H]"
+    ],
+    "rank5_r3": [
+     "C",
+     "c1ccccc1C[C@H]",
+     "c1ccccc1C[C@@H]"
+    ],
+    "rank6_r3": [
+     "C",
+     "c1ccccc1C[C@H]",
+     "c1ccccc1C[C@@H]"
+    ],
+    "rank7_r1": [
+     "C",
+     "C([C@H])c",
+     "C([C@@H])c"
+    ],
+    "rank8_r2": [
+     "C",
+     "c(cc)(cc)C[C@H]",
+     "c(cc)(cc)C[C@@H]"
+    ]
+   },
+   "same_canonical_smiles": true
+  },
+  "dexamphetamine_a|dexamphetamine_b|old": {
+   "J": 1.0,
+   "J_canonical_input": 1.0,
+   "differing_environments": {},
+   "same_canonical_smiles": true
+  }
+ }
+}
