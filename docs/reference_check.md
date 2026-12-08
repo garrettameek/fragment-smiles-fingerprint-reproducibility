@@ -22,6 +22,20 @@ written. For the census at 2025.09.4, 704 molecules differ in the order of the a
 their strings, and 508 need the earlier function to get their earlier features back. Read the
 counts by look as a description, and take the cause from the second part.
 
+The report file (the optional third argument of `compare`) holds:
+
+- `reference`, `running`: the versions of RDKit, mhfp, mapchiral and Python in the two environments
+- `n_canonical_smiles_differ`, `n_input_not_canonical`: molecules whose canonical SMILES differs
+  between the two, and input SMILES that are not canonical
+- `mhfp6` / `n_differ`, with the counts by group
+- `mhfp6` / `how`: for each molecule whose MHFP6 features differ, the least that has to be ignored
+  for the two feature sets to agree: chiral tags only, double-bond marks as well, or the order in
+  which the atoms of a fragment are written. `examples` gives pairs of strings for each
+- `mhfp6` / `cause`: how many of these molecules get their stored features back with the
+  `_StereochemDone` property removed from each fragment, and with the port of the earlier function
+- `mapc`: the number of molecules whose MAP4C features differ
+- `findings`: the same in sentences, as printed
+
 ## Results in this repository
 
 Step 18 of `run_all.sh` runs it on the census: identical under 2025.09.3, 1030 molecules different

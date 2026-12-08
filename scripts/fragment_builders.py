@@ -27,12 +27,14 @@ RADII = (1, 2, 3)
 
 
 def fragment_as_released(mol, bond_path):
+    """The fragment as the running RDKit release extracts it, which is what mhfp uses."""
     atom_map = {}
     fragment = PATH_TO_SUBMOL(mol, bond_path, atomMap=atom_map)
     return fragment, atom_map
 
 
 def fragment_without_stereochem_done(mol, bond_path):
+    """The released fragment without _StereochemDone, the property that RDKit 2025.09.4 lets it inherit."""
     fragment, atom_map = fragment_as_released(mol, bond_path)
     if fragment.HasProp("_StereochemDone"):
         fragment.ClearProp("_StereochemDone")
@@ -40,12 +42,18 @@ def fragment_without_stereochem_done(mol, bond_path):
 
 
 def fragment_without_computed_props(mol, bond_path):
+    """The released fragment with every computed property cleared, as the earlier function left it."""
     fragment, atom_map = fragment_as_released(mol, bond_path)
     fragment.ClearComputedProps()
     return fragment, atom_map
 
 
 def fragment_from_earlier_function(mol, bond_path):
+    """A Python port of pathToSubmol as it was before RDKit 2025.09.4 (pull request 8811).
+
+    It walks the bonds in the order of their indices, adds each atom when a bond first reaches it,
+    copies the bond with its type, aromatic flag and direction, and clears the computed properties.
+    """
     editable, atom_map = Chem.RWMol(), {}
     for bond_idx in sorted(bond_path):
         bond = mol.GetBondWithIdx(bond_idx)
@@ -63,10 +71,16 @@ def fragment_from_earlier_function(mol, bond_path):
 
 
 def fragment_in_earlier_atom_order(mol, bond_path):
+    """The released fragment with its atoms renumbered into the order of the earlier function.
+
+    This separates the two effects of the reimplementation: the properties are cleared, so only
+    the order of the atoms is left to differ from fragment_without_computed_props.
+    """
     fragment, atom_map = fragment_as_released(mol, bond_path)
     _, earlier_atom_map = fragment_from_earlier_function(mol, bond_path)
     if fragment.GetNumAtoms() == 0:
         return fragment, atom_map
+    # for each position in the earlier order, the atom of the parent molecule that sits there
     parent_atom_at = {index: parent for parent, index in earlier_atom_map.items()}
     fragment = Chem.RenumberAtoms(
         fragment, [atom_map[parent_atom_at[index]] for index in range(fragment.GetNumAtoms())])
@@ -84,6 +98,7 @@ FRAGMENT_BUILDERS = {"as_released": fragment_as_released,
 def mhfp_features_with(mol, build_fragment):
     """The MHFP6 features of mhfp 1.9.6 (radius 3, rings, minimum radius 1), with a chosen builder."""
     features = set()
+    # one unrooted string for each ring
     for ring in AllChem.GetSymmSSSR(mol):
         ring = list(ring)
         ring_bonds = set()
@@ -95,6 +110,7 @@ def mhfp_features_with(mol, build_fragment):
                         ring_bonds.add(bond.GetIdx())
         fragment, _ = build_fragment(mol, list(ring_bonds))
         features.add(AllChem.MolToSmiles(fragment, canonical=True))
+    # one string for each atom and radius, rooted at the atom
     for atom_idx in range(mol.GetNumAtoms()):
         for radius in RADII:
             bond_path = list(AllChem.FindAtomEnvironmentOfRadiusN(mol, radius, atom_idx))
