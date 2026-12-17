@@ -5,7 +5,7 @@ Data, scripts and results for the article
 > Meek GA. Fingerprints built from fragment SMILES depend on the toolkit release: a case study
 > with RDKit 2025.09.4. Manuscript in preparation, 2026.
 
-MHFP6, MAP4 and MAP4C describe a molecule by SMILES strings written for fragments of it. This
+MHFP6, MAP4 and MAP4C describe a molecule by SMILES strings written for its fragments. This
 repository measures how those features depend on the RDKit release and on the way the input
 SMILES is written, with the fingerprint packages held at fixed versions (mhfp 1.9.6, MAP4 at a
 pinned commit, mapchiral 0.0.7).
