@@ -24,4 +24,8 @@ keywords:
   - stereochemistry
   - reproducibility
 license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25355367
+    description: "Zenodo archive, all releases"
 repository-code: "https://github.com/garrettameek/fragment-smiles-fingerprint-reproducibility"

@@ -5,6 +5,9 @@ Data, scripts and results for the article
 > Meek GA. Fingerprints built from fragment SMILES depend on the toolkit release: a case study
 > with RDKit 2025.09.4. Manuscript in preparation, 2026.
 
+Every release of this repository is archived at Zenodo: 
+https://doi.org/10.5281/zenodo.25355367. That DOI covers all releases.
+
 MHFP6, MAP4 and MAP4C describe a molecule by SMILES strings written for its fragments. This
 repository measures how those features depend on the RDKit release and on the way the input
 SMILES is written, with the fingerprint packages held at fixed versions (mhfp 1.9.6, MAP4 at a
@@ -130,7 +133,7 @@ them is redistributed here.
 
 The scripts and the result files are released under the MIT License (`LICENSE`). The files in
 `data/` are derived from ChEMBL 37, which is distributed under the Creative Commons
-Attribution-ShareAlike 3.0 Unported license.
+Attribution-ShareAlike 4.0 license.
 
 ## Author
 
