@@ -1,0 +1,15 @@
+# A default environment for the examples in README.md, with Python 3.11 or 3.12:
+#
+#     python3.11 -m venv .venv
+#     source .venv/bin/activate
+#     pip install -r requirements.txt
+#
+# RDKit 2026.09.3 is the latest release that the article covers. The versions of mhfp,
+# mapchiral and NumPy are those of every run in the article.
+#
+# run_all.sh does not read this file. It builds one environment per RDKit release from the
+# files in environments/.
+rdkit==2026.9.3
+mhfp==1.9.6
+mapchiral==0.0.7
+numpy==1.26.4

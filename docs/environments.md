@@ -15,7 +15,8 @@ environment matplotlib 3.9.2, for the figures. `env_test.txt` holds only pytest 
 dependencies, for step 18.
 
 The files in `environments/` were written with `uv pip freeze` after a complete run on Ubuntu 24.04
-(x86_64), so they fix the dependencies of the packages above as well. To change an environment,
+(x86_64), so they fix the dependencies of the packages above as well. `requirements.txt` in the repository root is separate from these: it is a default environment for the
+examples in README.md, and `run_all.sh` does not read it. To change an environment,
 install into it and rewrite its file:
 
     uv pip freeze --python build/env_2025.9.4/bin/python > environments/env_2025.9.4.txt

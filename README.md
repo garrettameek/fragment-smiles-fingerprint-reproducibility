@@ -14,6 +14,19 @@ pinned commit, mapchiral 0.0.7).
 
 `scripts/18_check_reference.py` tests whether a set of molecules still gets the features that
 were stored for it. It needs RDKit and mhfp, and uses mapchiral if it is installed.
+`requirements.txt` gives a default environment for it, with Python 3.11 or 3.12:
+
+    python3.11 -m venv .venv
+    source .venv/bin/activate
+    pip install -r requirements.txt
+
+To try the check on the twelve molecules of `tests/data/reference_set.smi`:
+
+    python scripts/18_check_reference.py write   tests/data/reference_set.smi reference.json.gz
+    python scripts/18_check_reference.py compare tests/data/reference_set.smi reference.json.gz
+
+Both lines run in one environment here, so the second prints "All feature sets are the same as in
+the reference" and exits with status 0. For another set of molecules and two environments:
 
     python scripts/18_check_reference.py write   reference.smi reference.json.gz
     python scripts/18_check_reference.py compare reference.smi reference.json.gz report.json
