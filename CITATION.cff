@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these data, scripts or results, please cite the article and this repository."
+title: "Fragment-SMILES fingerprint reproducibility: data, scripts and results"
+type: software
+authors:
+  - family-names: Meek
+    given-names: "Garrett A."
+    orcid: "https://orcid.org/0000-0001-7088-5105"
+    affiliation: "Independent researcher"
+abstract: >-
+  Data, scripts and results for the article "Fingerprints built from fragment SMILES depend on
+  the toolkit release: a case study with RDKit 2025.09.4". The scripts measure how the features
+  of MHFP6, MAP4 and MAP4C depend on the RDKit release, with the fingerprint packages held at
+  fixed versions. The scripts and the result files are under the MIT License. The files in data/
+  are derived from ChEMBL 37, which is distributed under the Creative Commons
+  Attribution-ShareAlike 3.0 Unported license.
+keywords:
+  - molecular fingerprints
+  - MHFP6
+  - MAP4
+  - MAP4C
+  - SMILES
+  - RDKit
+  - stereochemistry
+  - reproducibility
+license: MIT
+repository-code: "https://github.com/garrettameek/fragment-smiles-fingerprint-reproducibility"
