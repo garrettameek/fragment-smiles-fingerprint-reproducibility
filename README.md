@@ -14,11 +14,12 @@ pinned commit, mapchiral 0.0.7).
 
 `scripts/18_check_reference.py` tests whether a set of molecules still gets the features that
 were stored for it. It needs RDKit and mhfp, and uses mapchiral if it is installed.
-`requirements.txt` gives a default environment for it, with Python 3.11 or 3.12:
+`requirements.txt` gives a default environment for it. With Python 3.11 or 3.12 as `python3`:
 
-    python3.11 -m venv .venv
-    source .venv/bin/activate
-    pip install -r requirements.txt
+    python3 -m venv .venv && source .venv/bin/activate && python -m pip install -r requirements.txt
+
+This is one line on purpose: if the environment cannot be made, nothing is installed into the
+environment that is already active.
 
 To try the check on the twelve molecules of `tests/data/reference_set.smi`:
 
