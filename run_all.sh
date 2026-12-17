@@ -5,7 +5,7 @@
 #
 #   ./run_all.sh      from the repository root; needs uv, curl, git and network access
 #
-# The two full runs before the model test had two designs took a little over four hours.
+# A complete run takes four to four and a half hours on one node.
 # Environments, downloads and large intermediates go to build/, which is not stored. The inputs
 # in data/ are read and not rebuilt (README.md names the script that made each). Each step is a test of
 # the article (Table 1) or a part of Additional file 1, and its comment names the section and

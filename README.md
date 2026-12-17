@@ -34,9 +34,9 @@ Requirements: [uv](https://docs.astral.sh/uv/), `curl`, `git` and network access
 
     ./run_all.sh
 
-`run_all.sh` builds one environment per RDKit release from the files in `environments/`, runs the
-nineteen steps below. Two complete runs
-took a little over four hours on one node, with about 5 GB of memory and a few gigabytes under
+`run_all.sh` builds one environment per RDKit release from the files in `environments/` and runs the
+nineteen steps below. A complete run
+takes four to four and a half hours on one node, with about 5 GB of memory and a few gigabytes under
 `build/`. `docs/environments.md` lists the releases, the pinned packages and how to change an
 environment.
 
@@ -92,7 +92,7 @@ of the file it writes. Where the article and the code name a quantity differentl
 | `chembl37_approved_records.smi` | the 3253 approved small-molecule records from which the census is taken | `00_fetch_chembl_approved.py` |
 | `chembl37_approved_raw.json`, `chembl37_approved_source.md` | the 4225 records as returned, the retrieval query and the five criteria of the census | `00_fetch_chembl_approved.py`; the note by hand |
 | `library_50k.tsv`, `library_50k_source.json` | 50,000 ChEMBL 37 compounds, the 2,000 used as queries, and the pool they were drawn from | `make_library.py` |
-| `random_smiles_500x5.tsv` | five equivalent SMILES for each of 500 census molecules | `make_random_smiles.py` |
+| `random_smiles_500x5.tsv` | five equivalent SMILES for each of 500 census molecules | `make_random_smiles.py`, under RDKit 2026.09.2 |
 | `drift_targets.tsv`, `drift_targets_source.json` | compounds with IC50 or Ki values for eight ChEMBL 37 targets, and the retrieval query | `fetch_chembl_targets.py` |
 
 `run_all.sh` reads these files and does not rebuild them. Step 0 checks that the census follows

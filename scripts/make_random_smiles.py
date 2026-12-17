@@ -11,11 +11,22 @@ import sys
 
 from rdkit import Chem, rdBase
 
-rows = [l.split("\t") for l in open(sys.argv[1]).read().splitlines() if l.strip()]
-rows = [(s, cid) for s, cid in rows if Chem.MolFromSmiles(s) is not None]
-random.seed(1)
-rdBase.SeedRandomNumberGenerator(1)
-with open(sys.argv[2], "w") as fh:
-    for s, cid in random.sample(rows, 500):
-        m = Chem.MolFromSmiles(s)
-        fh.write("\t".join([cid] + [Chem.MolToSmiles(m, doRandom=True) for _ in range(5)]) + "\n")
+N_MOLECULES = 500
+N_SMILES_PER_MOLECULE = 5
+SEED = 1
+
+census_path, out_path = sys.argv[1:3]
+
+# the census molecules that RDKit parses, as (SMILES, ChEMBL ID)
+census = [line.split("\t") for line in open(census_path).read().splitlines() if line.strip()]
+census = [(smiles, chembl_id) for smiles, chembl_id in census if Chem.MolFromSmiles(smiles) is not None]
+
+# one seed for the choice of molecules and one for RDKit's random SMILES writer
+random.seed(SEED)
+rdBase.SeedRandomNumberGenerator(SEED)
+
+with open(out_path, "w") as out:
+    for smiles, chembl_id in random.sample(census, N_MOLECULES):
+        mol = Chem.MolFromSmiles(smiles)
+        random_smiles = [Chem.MolToSmiles(mol, doRandom=True) for _ in range(N_SMILES_PER_MOLECULE)]
+        out.write("\t".join([chembl_id] + random_smiles) + "\n")
