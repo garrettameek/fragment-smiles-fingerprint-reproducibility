@@ -31,9 +31,7 @@
 # resident set size") into the log.
 #
 # Exit status: that of run_all.sh. Where the checks on the manuscript are present, its last
-# step is check_consistency.py, which exits with 1 while a \pending{} placeholder is in the manuscript. With "0 failed" and
-# "0 in the article, 0 in the Supporting Information" in the last lines of the log, a
-# status of 1 means placeholders only.
+# step is check_consistency.py, which exits with 1 if any check fails.
 # ---------------------------------------------------------------------------
 set -euo pipefail
 cd "${SLURM_SUBMIT_DIR:-$(pwd)}"
